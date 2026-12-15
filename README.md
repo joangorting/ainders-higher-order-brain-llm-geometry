@@ -1,6 +1,6 @@
 # Pairwise Geometry and O-Information Cannot Identify Interaction Order: A Formally Verified Five-Party Framework and Eight-Confound Audit of Macroscopic Human Brains and Language Models
 
-**Anders Houlberg and Ainders Math Lab** · Ainders · 15 December 2026 · v1.0.0  
+**Anders Houlberg and Ainders Math Lab** · Ainders · 15 December 2026 · v1.0.1  
 [Read the paper](PAPER.md) · [Repository](https://github.com/joangorting/ainders-higher-order-brain-llm-geometry) · [Attribution](AUTHORS.md) · [Citation](CITATION.cff) · [License](LICENSE)
 
 Two positive probability laws can agree on **every pair distribution and on zero O-information** while only one has an irreducible fifth-order interaction. The paper constructs such laws and shows what can be learned by fitting all four-site marginals. Appendix B maps the formal claims to Lean declarations. Appendix C records fit discrepancies and the limits of numerical verification.
@@ -10,10 +10,10 @@ Two positive probability laws can agree on **every pair distribution and on zero
 | Evidence | Scope |
 |---|---|
 | Lean 4 | 92 standalone Lean v4.34.1 files, including 51 dependencies and 41 core modules. [111 unique unconditional standard-axiom theorems](receipts/lean_111_unconditional.stdout) · [41/41 `leanchecker` core modules](receipts/leanchecker.stdout) |
-| Empirical receipts | [19/19 empirical JSON receipts](python/verify_empirical_receipts.py) checked, including the article-level binary counts and stratified summaries. |
+| Empirical receipts | [20/20 empirical JSON receipts](python/verify_empirical_receipts.py) checked, including the article-level binary counts and stratified summaries. |
 | Paper proofs | Strictly positive matched laws throughout the attainable full-support range and the entropy identity for a four-site maximum-entropy projection. Rational intervals certify the explicit binary example and the noisy ring calculations. |
 | Human recordings | Four distinct cohorts with 19, 100, 88 and 50 participants. The 257 participants contribute macroscopic scalp EEG or whole-cortex BOLD fMRI measurements. There is no single pooled human test or inference about single-neuron or intracellular dynamics. |
-| Model activations | Pooled binary e-values reach 3.16e+8 for GPT-2 PCs and 7.32e+7 for Qwen norms. Within token-frequency quintiles the common-tilt products fall below one for these probes and both large SmolLM2 results. Qwen norms retain evidence with separate tilts. |
+| Model activations | Token-frequency conditioning attenuates all four headline pooled e-values in 44/44 paired comparisons. Separate tilts retain evidence for Qwen norms in 7/11 splits. |
 | Structural controls | Static *C. elegans* graph and orientation experiments test geometry. They supply no dynamical measure of interaction order. |
 
 The tests concern the observed laws and their reference models. They do not establish a classifier, a direct difference between systems or a marker of consciousness.
@@ -35,10 +35,10 @@ The tests concern the observed laws and their reference models. They do not esta
 
 | Sources | Modules | Receipts | Result |
 | --- | ---: | ---: | --- |
-| [Core](lean) and [Astra 62](lean/astra62) | 4 + 9 | 44 | Five-point metric bounds, source realization, entropy-cost and visibility inequalities |
-| [Astra 63](lean/astra63) | 9 | 17 | A fixed cyclic ternary kernel across all 120 channel orders spans at most 6 of 32 directions, or 5 after centering. Positive interactions can be invisible to every such kernel. A linear dual bound certifies entropy gain. |
-| [Astra 64](lean/astra64) | 10 | 21 | Any strictly positive balanced ternary law can arise from uncorrelated real variables with any positive diagonal covariance. Binary zero-line-sum residuals are parity multiples. Ternary Walsh inversion recovers every direction if all kernel coefficients are nonzero. Quadratic bounds certify entropy and fit error. |
-| [Astra 65](lean/astra65) | 9 | 29 | `Ghost` exhibits fifth-order temporal dependence with uniform one-time observations. `Bags` bounds an e-value for independent documents with arbitrary within-document dependence. The exact binary conditional test is derived separately in §4.7. |
+| [Core](lean) and [Source geometry](lean/astra62) | 4 + 9 | 44 | Five-point metric bounds, source realization, entropy-cost and visibility inequalities |
+| [Ternary contrasts](lean/astra63) | 9 | 17 | A fixed cyclic ternary kernel across all 120 channel orders spans at most 6 of 32 directions, or 5 after centering. Positive interactions can be invisible to every such kernel. A linear dual bound certifies entropy gain. |
+| [Parity and stability](lean/astra64) | 10 | 21 | Any strictly positive balanced ternary law can arise from uncorrelated real variables with any positive diagonal covariance. Binary zero-line-sum residuals are parity multiples. Ternary Walsh inversion recovers every direction if all kernel coefficients are nonzero. Quadratic bounds certify entropy and fit error. |
+| [Memory and document tests](lean/astra65) | 9 | 29 | `Ghost` exhibits fifth-order temporal dependence with uniform one-time observations. `Bags` bounds an e-value for independent documents with arbitrary within-document dependence. The exact binary conditional test is derived separately in §4.7. |
 
 For five sites the entropy regret is at most $\lVert L\rVert_2^2/64$ and the distance to the maximum-entropy fit at most $\lVert L\rVert_2/16$, where $L$ is the orthogonal projection of the log of a positive feasible fit onto the top-order space. The [Cambridge calculation](receipts/astra64_verify.stdout) gives 152/152 interval widths below $3.05\times10^{-25}$ nats. Sign averaging retains one direction carrying just 0.02208% of the squared fifth-order kernel norm. All 152 tables attain both score signs across orientations and 133 reverse under a global flip.
 
@@ -51,15 +51,15 @@ shasum -a 256 -c receipts/SHA256SUMS.txt
 python3 -O -E -B python/verify_empirical_receipts.py
 python3 -O -E -B python/verify.py
 python3 -O -E -B python/controls.py
-python3 -O -E -B python/astra64/sharp.py
-python3 -O -E -B python/astra64/controls.py
-(cd results && python3 -O -E -B ../python/astra65/controls.py) | cmp - receipts/astra65_controls.stdout
+python3 -O -E -B python/*64/sharp.py
+python3 -O -E -B python/*64/controls.py
+(cd results && python3 -O -E -B ../python/*65/controls.py) | cmp - receipts/*65_controls.stdout
 python3 -O -E -B python/pentagram_synergy_kernel.py
 ```
 
-The empirical verifier tests selected fields and decision rules in 19 empirical JSON files. It checks recorded comparisons, fit diagnostics and surrogate arithmetic, including 24 rank and position rows, 11 replication rows and four EEG duality panels.
+The empirical verifier tests selected fields and decision rules in 20 empirical JSON files. It checks recorded comparisons, fit diagnostics and surrogate arithmetic, including 24 rank and position rows, 11 replication rows and four EEG duality panels.
 
-For the article receipt it enumerates the feasible binary tables from counts using `math.lgamma`, checks MH scores and both products from stratum summaries, and reconstructs 24 mixture laws from their fitted parameters. The absolute differences from these archived floating-point calculations must be below `1e-10`. Replaying large exponentiated values at this precision can depend on Python and the platform math library.
+For v1.0.1 the verifier enumerates conditional binary tables from pooled counts and all 358 retained strata, checks both tilt products and reconstructs 24 mixture laws. It checks the ordered row digest and recounts the paired comparisons from per-seed e-values. Resplit counts are unavailable. The historical v1.0.0 check uses saved stratum summaries. The absolute differences from these archived floating-point calculations must be below `1e-10`. Replaying large exponentiated values at this precision can depend on Python and the platform math library.
 
 The checksum manifest also covers the separate GPU transform check (`results/check.json`), follow-up analyses and text records. File integrity, internal consistency and independent reproduction from raw measurements are three distinct checks.
 
@@ -98,7 +98,7 @@ cmp "$out/kernel" receipts/leanchecker.stdout
 1. Check the build inventory and scan all 92 Lean sources for forbidden proof shortcuts.
 2. Compile the dependencies and core sources with warnings as errors and check all 111 distinct axiom reports against the requested declarations. Each saved report lists exactly `[propext, Classical.choice, Quot.sound]`.
 3. Replay all 41 core modules through `leanchecker`. Omitting `--leanchecker` skips this step.
-4. Run the finite, rational, visibility, iterative proportional fitting (IPF) and empirical checks. All Python checks run with `-O -E -B`. Generated files stay in a temporary directory. The two Astra 64 standard-library checks compare integer sharpness and rational controls with their saved outputs. The Astra 65 control must match its archived output byte for byte. The binary bridge is recomputed. The Chennu refit uses `results/main.npz` if supplied and checks the archived summary otherwise.
+4. Run the finite, rational, visibility, iterative proportional fitting (IPF) and empirical checks. All Python checks run with `-O -E -B`. Generated files stay in a temporary directory. Two standard-library checks compare integer sharpness and rational controls with their saved outputs. The independent-document control must match its archived output byte for byte. The binary bridge is recomputed. The Chennu refit uses `results/main.npz` if supplied and checks the archived summary otherwise.
 
 ## Reading the numerical records
 
@@ -122,18 +122,34 @@ The two pretrained signed scores give $z=+8.47$ and $+4.87$ with $p=0.005$ each.
 
 ### One position per article
 
-[Section 8.5](PAPER.md#85-independent-article-replication-and-common-cause-collapse) and the [article receipt](results/llm_28k_fable_confound8.json) start from one paragraph per distinct WikiText-103 article. Of 28,954 inputs, 28,934 reach zero-based position 32 for GPT-2 (layer 6), 28,941 for Qwen2.5-0.5B (layer 12) and 28,943 for SmolLM2-360M (layer 16). Each retained sample is split in half. The training half fixes the feature map, thresholds, tilts and token-frequency bins. Calibration assumes independent articles with a common law within each tested population.
+The [v1.0.1 primary audit](results/llm_v101_clean_dedup.json) uses the [WikiText-103 raw training split](https://huggingface.co/datasets/Salesforce/wikitext). The parser requires blank lines around top-level headings and preserves internal equals signs, as in `= E = MC ² ( Mariah Carey album ) =`. It takes the first eligible paragraph of at least 160 characters. Before splitting, it removes repeats of either the normalized title (trimmed and lowercased) or the trimmed opening paragraph. Of 28,471 eligible records, 241 repeated a title and none of the remaining paragraphs repeated, leaving **28,230 strictly distinct eligible opening paragraphs**.
 
-The four large pretrained binary results follow. $p_F$ uses exact conditional probabilities. The token-frequency columns use no hidden states for grouping. $E_g$ applies a common training tilt and $E_s$ uses separate training tilts. MH probabilities use a normal approximation.
+For each tokenizer we retain paragraphs that reach zero-based position 32 and sample that position alone. Conservative 33-token-prefix deduplication retains the first occurrence in corpus order. The three tokenizers share **28,205 articles**. For the primary split, each model follows the same seeded permutation of the full corpus (seed 20261215), restricted to its retained rows. Pretrained and untrained weights use the same split.
 
-| Probe | Held-out $p_F$ | Held-out $E$ | Before $z$ | Token MH $z$ ($p$) | Token $E_g$ | Token $E_s$ |
+| Model | Layer | Retained | Train | Evaluation |
+| --- | ---: | ---: | ---: | ---: |
+| GPT-2 | 6 | 28,212 | 14,106 | 14,106 |
+| Qwen2.5-0.5B | 12 | 28,218 | 14,109 | 14,109 |
+| SmolLM2-360M | 16 | 28,217 | 14,108 | 14,109 |
+
+[Section 8.5](PAPER.md#85-article-level-audit-and-token-frequency-conditioning) reports all controls. Training fixes the feature map, thresholds, tilts and token-frequency quintiles. The four headline pretrained probes use exact conditional Fisher probabilities $p_F$. The Mantel–Haenszel (MH) probabilities use a normal approximation. $E_g$ applies the pooled training tilt in each bin and $E_s$ uses separate training tilts. Calibration assumes independent articles with a common law within each tested population.
+
+| Pretrained probe | $p_F$ | Pooled $E$ | Token MH $z$ | MH $p$ | Token $E_g$ | Token $E_s$ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| GPT-2 PCs | 1.96e-10 | 3.16e+8 | −6.79 | +0.01 (0.996) | 0.053 | 0.146 |
-| Qwen norms | 1.97e-9 | 7.32e+7 | −6.06 | −0.90 (0.368) | 2.36e-5 | 391.86 |
-| SmolLM2 norms | 8.63e-8 | 2.23e+6 | −5.43 | −2.16 (0.031) | 0.134 | 1.07 |
-| SmolLM2 PCs | 1.07e-6 | 2.11e+5 | +5.04 | −0.90 (0.369) | 0.012 | 1.45 |
+| GPT-2 PCs | 5.8015150036936765e-06 | 34262.04844270069 | -1.0313075575830188 | 0.3023966153727544 | 1.1681359622155487 | 1.2079163713470624 |
+| Qwen norms | 8.167610977884427e-09 | 12597893.127773067 | -1.868499341626752 | 0.061692501812120534 | 0.002225007345666794 | 44.79194257165796 |
+| SmolLM2 norms | 5.467357356338697e-08 | 4736275.911306459 | -2.5125524329009483 | 0.011986129199961984 | 3.98986176840895 | 2.0320748022718194 |
+| SmolLM2 PCs | 8.989912539504736e-12 | 2649855626.4689794 | 0.757981901473279 | 0.4484618175424465 | 0.6650175773213491 | 0.32437021066892396 |
 
-Token-frequency quintiles retain 83% and 86% of the conditional null SD for Qwen and SmolLM2 norms. Total-norm deciles leave SDs of just 0.125 and 0.098. Joint bins also reduce variation. Two- and three-class Bernoulli mixtures fitted on training counts underpredict $I_5$ for all four rows. The large pooled effects are sensitive to input composition, with residual evidence in Qwen norms under separate tilts. All untrained held-out binary Fisher probabilities exceed 0.1. Random weights cannot rule out common input in pretrained models. The ternary results lack a stratified test.
+Strict deduplication preserves the three main findings. The four headline probes yield large pooled e-values. Token-frequency conditioning attenuates all four under the global tilt (Confound #8), and Qwen norms retain evidence under separate tilts. In the primary split, all four $E_g$ fall below 20 and two remain above one. For Qwen norms, the highest-frequency bin contributes 5.172 to $\log E_s=3.802$. The other bins together contribute a negative log ratio. This concentration suggests heterogeneity across bins. It does not identify a causal mechanism. Two untrained PC probes also exceed the pooled threshold of 20. The comparisons are exploratory.
+
+**Paired split sensitivity.** For seeds 20261215 through 20261225 we refit the four headline pretrained probes on matched splits of the 28,205 common articles (14,102 training and 14,103 evaluation). Token-frequency conditioning gave $E_g < E_{\rm pooled}$ in **44/44** comparisons. Pooled $E\ge20$ in **40/44**, compared with $E_g\ge20$ in **4/44**. For Qwen norms, separate tilts gave $E_s\ge20$ in **7/11** splits. Only **1/11** splits had all four $E_g<1$. These overlapping resplits measure sensitivity to the split rather than independent population replication.
+
+**Correction from v1.0.0.** The previous heading regex admitted 486 table lines as headings. The extraction included 248 duplicate articles among 28,954 paragraph records. These audit counts describe the old extraction. Changing the heading boundaries also changes paragraph selection. The v1.0.0 JSON remains unchanged in [the results archive](results). In v1.0.1, `gamma_train` and `gamma_eval` use even-minus-odd parity (`+PARITY_SIGNS`), matching `gamma_lc`.
+
+The [generator](python/run_llm_v101_clean.py) records the corpus order in [the row manifest](receipts/ordered_row_hashes_28230.txt). Each line gives the zero-based index, the first 16 hexadecimal digits of SHA-256 over the title, newline and paragraph, and the title. The JSON includes the full SHA-256 digest of the ordered list of these prefixes.
+
+To repeat extraction, install NumPy, SciPy, PyTorch, datasets and transformers, then run `python3 python/run_llm_v101_clean.py` with access to the corpus and model weights. The archived driver writes its cache and receipts under `~/openai-math-lab/wave2_hidden_order/v101_clean/`. Set `out_dir` in a working copy to an unused directory to preserve previous outputs.
 
 ### Optional raw-data runs
 
@@ -161,10 +177,10 @@ ln -s "$root"/results/*.json "$replay/results/"
   export A100_RESULTS="$replay/results"
   echo "dc8b8a6751a8d196c3cb909249b0211bc887bf64baa5a9c45e9de790e38d9584  main.npz" > Inputs.sha256
   (cd results && shasum -a 256 main.json oinfo_head2head.json order_ladder.json eegmmidb_n100_exact.json) >> Inputs.sha256
-  python3 -O -E -B "$root/python/astra63/exact.py"
-  python3 -O -E -B "$root/python/astra63/bounds.py"
-  python3 -O -E -B "$root/python/astra64/verify.py"
-  "${NUMPY_PYTHON:-python3}" -O -E -B "$root/python/astra63/audit.py"
+  python3 -O -E -B "$root"/python/*63/exact.py
+  python3 -O -E -B "$root"/python/*63/bounds.py
+  python3 -O -E -B "$root"/python/*64/verify.py
+  "${NUMPY_PYTHON:-python3}" -O -E -B "$root"/python/*63/audit.py
 )
 ```
 

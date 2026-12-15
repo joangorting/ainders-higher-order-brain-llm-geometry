@@ -1,16 +1,16 @@
 # Pairwise Geometry and O-Information Cannot Identify Interaction Order: A Formally Verified Five-Party Framework and Eight-Confound Audit of Macroscopic Human Brains and Language Models
 
 **Anders Houlberg and Ainders Math Lab** · Ainders  
-Ainders Math Lab · 15 December 2026 · Version 1.0.0  
+Ainders Math Lab · 15 December 2026 · Version 1.0.1  
 [Software and numerical records](https://github.com/joangorting/ainders-higher-order-brain-llm-geometry) · [Verification guide](README.md) · [Contributions](AUTHORS.md)
 
-[92 standalone Lean v4.34.1 files](lean) · [111 unique unconditional standard-axiom theorems](receipts/lean_111_unconditional.stdout) · [41/41 kernel checks](receipts/leanchecker.stdout) · [19/19 empirical JSON receipts](python/verify_empirical_receipts.py)
+[92 standalone Lean v4.34.1 files](lean) · [111 unique unconditional standard-axiom theorems](receipts/lean_111_unconditional.stdout) · [41/41 kernel checks](receipts/leanchecker.stdout) · [20/20 empirical JSON receipts](python/verify_empirical_receipts.py)
 
 ## Abstract
 
 Can knowledge of every pair distribution and one multivariate entropy statistic determine whether five variables interact irreducibly? We construct two strictly positive laws with identical ten pair marginals and zero O-information. One factors over pairs. The other has a nonzero fifth-order log-linear contrast. The ambiguity extends throughout the attainable full-support range of two geometric summaries, a normalized four-point defect and a parity gap between five-point tours. We prove the full-support result on paper. In Lean we characterize the closed metric range and realize every point with ten independent binary sources, each visible at one or two sites. A maximum-entropy fit to all four-site marginals supplies the missing comparison. The difference between its O-information and that of the data equals three times the fifth-order Kullback–Leibler divergence. A cyclic ternary kernel across all 120 orders sees at most six of 32 directions. Axis reversals can recover all 32 under a nonvanishing Walsh condition. Linear and quadratic entropy bounds certify fitting accuracy independently of convergence.
 
-Four human cohorts contributed 257 participants. In propofol EEG, both reference-specific median intervals lay within the chosen materiality band. Resting EEG depended on preprocessing, clinical differences appeared in pair fits and pooled fMRI showed no detectable fifth-order phase excess. We audit eight confounds in interpreting these observations and language-model activations. A stationary counterexample has zero instantaneous fifth-order divergence despite persistent fifth-order autocorrelation. We therefore also sample one fixed position per article, starting from 28,954 WikiText-103 articles. Under an independent-article model, exact held-out binary e-values reach $3.16\times10^8$ for GPT-2 principal components and $7.32\times10^7$ for Qwen2.5 norms. Stratifying by training-set input token frequency reduces the corresponding common-tilt products to 0.053 and $2.36\times10^{-5}$. Both large SmolLM2 results also fall below one. Qwen norms retain an e-value of 391.86 with a separate training tilt per frequency bin. The evidence for pooled interaction order is sensitive to input composition. These tests establish neither a causal mechanism nor a distinction between brains and language models.
+Four human cohorts contributed 257 participants. In propofol EEG, both reference-specific median intervals lay within the chosen materiality band. Resting EEG depended on preprocessing, clinical differences appeared in pair fits and pooled fMRI showed no detectable fifth-order phase excess. We audit eight confounds in interpreting these observations and language-model activations. A stationary counterexample has zero instantaneous fifth-order divergence despite persistent fifth-order autocorrelation. The v1.0.1 audit samples one fixed position per article from 28,230 distinct eligible WikiText-103 paragraphs. Token-frequency conditioning attenuates all four headline pooled binary e-values under a common training tilt in 44 of 44 paired comparisons. Separate tilts retain evidence for Qwen norms in 7 of 11 overlapping splits at the threshold of 20. These tests establish neither a causal mechanism nor a distinction between brains and language models.
 
 ## 1. What is identified?
 
@@ -339,7 +339,7 @@ Indeed $2^n\lVert y-F\rVert_2^2\le\lVert y-F\rVert_1^2\le2D_{\rm KL}(y\Vert F)$.
 
 ### 4.7 Temporal fifth-order autocorrelation and finite-sample held-out e-values
 
-**Confound 7.** A process can have independent coordinates at each time yet carry memory in products involving all five coordinates. The [Astra 65 formalization](lean/astra65) gives a finite example and a test for independent groups of observations. An e-value is a nonnegative statistic with expectation at most one under the null. We then derive a different test for one binary tuple per independent article.
+**Confound 7.** A process can have independent coordinates at each time yet carry memory in products involving all five coordinates. The [formalization of temporal dependence](lean/astra65) gives a finite example and a test for independent groups of observations. An e-value is a nonnegative statistic with expectation at most one under the null. We then derive a different test for one binary tuple per independent article.
 
 **A stationary counterexample.** On five trits let a hidden state consist of signs $s_i\in\{-1,1\}$ with any fixed joint law and an independent flag $B$ with $\Pr(B=1)=1/3$. Start at this law. Each step retains the state with probability $\rho$ and otherwise redraws it independently. Conditional on the path, emit independent vectors with
 
@@ -521,7 +521,7 @@ The corresponding entropy and PT-adjusted contrasts use the separate head-to-hea
 
 At both references the order-two term accounts for most baseline total correlation. Under Cz, the full $\Omega$ change and the change in $\Omega(Q_2)$ point in the same direction. The unadjusted fifth-order change has nominal $p=0.044559478759765625$ at Cz, while its PT-adjusted counterpart has $p=0.06628799438476562$. At CAR the full $\Omega$ change points in the opposite direction. These secondary results illustrate why a single reference or a single unadjusted order would give an incomplete account.
 
-**Independent paired replay.** Let $\Delta$ denote moderate minus baseline. For each of the 19 participants define $A=\Delta\Omega(P)$, $B=\Delta\Omega(Q_2)$ and $R=A-B$. The [Astra 63 replay](receipts/astra63_audit.stdout) uses the legacy reference suffixes. Its decomposition headed `CAR` is **index 1, Cz** (`Ref1_CAR`) in the driver. Means add exactly, so the two shares below use the same denominator $\overline A$. The probabilities are exact two-sided signed-rank tests on paired changes.
+**Independent paired replay.** Let $\Delta$ denote moderate minus baseline. For each of the 19 participants define $A=\Delta\Omega(P)$, $B=\Delta\Omega(Q_2)$ and $R=A-B$. The [independent replay](receipts/astra63_audit.stdout) uses the legacy reference suffixes. Its decomposition headed `CAR` is **index 1, Cz** (`Ref1_CAR`) in the driver. Means add exactly, so the two shares below use the same denominator $\overline A$. The probabilities are exact two-sided signed-rank tests on paired changes.
 
 | Index 1 · Cz | Mean change (nats) | Share of observed mean | Unadjusted $p$ |
 | --- | ---: | ---: | ---: |
@@ -828,38 +828,44 @@ For the pretrained ternary `Top5PCs` probe in SmolLM2, the $I^{(3)}$ and $I^{(4)
 
 Theorem 7 explains why orthogonality alone cannot rule out these signals. For example, pretrained Qwen's ternary `MidTop5PCs` in §8.3 has mean absolute raw correlation $4.90\times10^{-16}$ ($0.00$ rounded) after first-position removal. Its Copula-PT $z$ values at orders three, four and five are $+752.82$, $+37.36$ and $+4.25$. The lifting theorem establishes compatibility with diagonal covariance. It makes no prediction about how a transformer produces its activations.
 
-### 8.5 Independent-article replication and common-cause collapse
+### 8.5 Article-level audit and token-frequency conditioning
 
-The [article receipt](results/llm_28k_fable_confound8.json) replaces consecutive positions with one observation per article. This addresses temporal replication (§4.7) and exposes **Confound 8, input-level common-cause mixing**. Even if each conditional law has low order, the log of a mixture is generally not a sum of low-order terms. Common inputs can generate higher-order correlations in neural population models, as shown by Amari et al. [30] and Macke, Opper and Bethge [31]. Here we ask whether the binary evidence persists within groups determined by a measured input alone.
+The article-level design replaces consecutive positions with one observation per article. This addresses temporal replication (§4.7) and exposes **Confound 8, input-level common-cause mixing**. Even if each conditional law has low order, the log of a mixture is generally not a sum of low-order terms. Common inputs can generate higher-order correlations in neural population models, as shown by Amari et al. [30] and Macke, Opper and Bethge [31]. Here we ask whether the binary evidence persists within groups determined by a measured input alone.
 
-**Sampling and prediction.** From the [WikiText-103 raw training split](https://huggingface.co/datasets/Salesforce/wikitext) we take the first eligible paragraph (at least 160 characters) from each of 28,954 distinct Wikipedia articles. After a common shuffle (seed 20261215), each tokenizer retains only paragraphs reaching zero-based `token_pos = 32`. We use that position alone and split the retained sequence 50/50, giving the extra observation to evaluation. Each row below covers both pretrained (P) and untrained (U, initialization seed 999) weights.
+**Sampling and prediction.** The [v1.0.1 primary audit](results/llm_v101_clean_dedup.json) uses the [WikiText-103 raw training split](https://huggingface.co/datasets/Salesforce/wikitext). The parser requires blank lines around top-level headings and preserves internal equals signs, as in `= E = MC ² ( Mariah Carey album ) =`. It takes the first eligible paragraph of at least 160 characters. Before splitting, it removes repeats of either the normalized title (trimmed and lowercased) or the trimmed opening paragraph. Of 28,471 eligible records, 241 repeated a title and none of the remaining paragraphs repeated, leaving **28,230 strictly distinct eligible opening paragraphs**.
 
-| Architecture | Layer | Input articles | Retained | Training | Held out |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| GPT-2 | 6 | 28,954 | 28,934 | 14,467 | 14,467 |
-| Qwen2.5-0.5B | 12 | 28,954 | 28,941 | 14,470 | 14,471 |
-| SmolLM2-360M | 16 | 28,954 | 28,943 | 14,471 | 14,472 |
+For each tokenizer we retain paragraphs that reach zero-based position 32 and sample that position alone. Conservative 33-token-prefix deduplication retains the first occurrence in corpus order. The three tokenizers share **28,205 articles**. For the primary split, each model follows the same seeded permutation of the full corpus (seed 20261215), restricted to its retained rows. Pretrained and untrained weights use the same split.
 
-Training determines the centering vector, PC directions (largest absolute loading positive), coordinate quantiles, stratum cutpoints and tilts. N denotes `CenteredSubspaceNorms`, the five consecutive block norms of the centered hidden vector. PC denotes `MidTop5PCs`. The binary and ternary encodings use training medians and tertiles respectively. The exact calibration in §4.7 assumes iid article tuples conditional on training, or iid draws within each stratum for the stratified test. Shared topics, sources and editorial conventions can induce dependence across distinct articles. One paragraph per article removes repeated positions within articles without guaranteeing independence between them.
+| Model | Layer | Retained | Train | Evaluation |
+| --- | ---: | ---: | ---: | ---: |
+| GPT-2 | 6 | 28,212 | 14,106 | 14,106 |
+| Qwen2.5-0.5B | 12 | 28,218 | 14,109 | 14,109 |
+| SmolLM2-360M | 16 | 28,217 | 14,108 | 14,109 |
 
-**Unstratified results.** Entries are held out except for the column marked “all”, which reuses training observations and is descriptive. Binary $I_5$ is in nats. The SD is the conditional null standard deviation of $k$ in counts, and $z=-\mathbb E_0 k/\mathrm{SD}_0(k)$ uses the observed origin. The exact two-sided $p_F$ and the predictive $E_{\rm cond}$ answer different questions. The last column gives the unstratified ternary likelihood statistic $G^2=2n\widehat I_5$ with an asymptotic $\chi^2_{32}$ tail.
+**Correction from v1.0.0.** The previous heading regex admitted 486 table lines as headings. The extraction included 248 duplicate articles among 28,954 paragraph records. These audit counts describe the old extraction. Changing the heading boundaries also changes paragraph selection. The v1.0.0 JSON remains unchanged in [the results archive](results). In v1.0.1, `gamma_train` and `gamma_eval` use even-minus-odd parity (`+PARITY_SIGNS`), matching `gamma_lc`.
+
+The [generator](python/run_llm_v101_clean.py) records the corpus order in [the row manifest](receipts/ordered_row_hashes_28230.txt). Each line gives the zero-based index, the first 16 hexadecimal digits of SHA-256 over the title, newline and paragraph, and the title. The JSON includes the full SHA-256 digest of the ordered list of these prefixes.
+
+Training determines the centering vector, PC directions (largest absolute loading positive), coordinate quantiles, stratum cutpoints and tilts. P denotes pretrained weights and U denotes untrained weights (initialization seed 999). The norm probe uses `CenteredSubspaceNorms`, the five consecutive block norms of the centered hidden vector. The PC probe uses `MidTop5PCs`. The binary and ternary encodings use training medians and tertiles respectively. The exact calibration in §4.7 assumes iid article tuples conditional on training, or iid draws within each stratum for the stratified test. Shared topics, sources and editorial conventions can induce dependence across distinct articles. One paragraph per article removes repeated positions within articles without guaranteeing independence between them.
+
+**Unstratified results.** Entries are held out except for the column marked “all”, which reuses training observations and is descriptive. Binary $I_5$ is in nats. The SD is the conditional null standard deviation of $k$ in counts, and $z=-\mathbb E_0 k/\mathrm{SD}_0(k)$ uses the observed origin. The exact two-sided $p_F$ and the predictive $E_{\rm cond}$ answer different questions. The last column gives the unstratified ternary likelihood statistic $G^2=2n\widehat I_5$ with an asymptotic $\chi^2_{32}$ tail. The detailed tables use five significant digits. The four headline comparisons below retain the JSON precision.
 
 | Model · probe | Binary $I_5$ | SD | $z$ | $p_F$ | $E_{\rm cond}$ | $p_F$ all | Ternary $G^2$ ($p$) |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| GPT-2 P · N | 0.000198 | 1.934 | +2.40 | 0.021 | 17 | 0.000462 | 10.14 (0.9999) |
-| GPT-2 P · PC | 0.00142 | 2.114 | -6.79 | 1.96e-10 | 3.16e+8 | 5.68e-16 | 88.25 (3.66e-7) |
-| GPT-2 U · N | 3.58e-5 | 3.425 | +1.02 | 0.379 | 0.313 | 0.918 | 34.87 (0.333) |
-| GPT-2 U · PC | 3.36e-6 | 3.651 | +0.31 | 0.785 | 0.631 | 0.847 | 38.05 (0.213) |
-| Qwen P · N | 0.00127 | 2.990 | -6.06 | 1.97e-9 | 7.32e+7 | 2.13e-19 | 75.07 (2.56e-5) |
-| Qwen P · PC | 0.000122 | 2.693 | +1.87 | 0.066 | 0.148 | 0.510 | 84.11 (1.45e-6) |
-| Qwen U · N | 9.29e-5 | 3.548 | -1.64 | 0.120 | 2.7 | 0.090 | 31.73 (0.480) |
-| Qwen U · PC | 1.33e-5 | 3.691 | -0.62 | 0.587 | 0.276 | 0.044 | 34.82 (0.335) |
-| SmolLM2 P · N | 0.00102 | 2.805 | -5.43 | 8.63e-8 | 2.23e+6 | 1.72e-15 | 76.73 (1.53e-5) |
-| SmolLM2 P · PC | 0.000874 | 2.788 | +5.04 | 1.07e-6 | 2.11e+5 | 2.64e-14 | 95.15 (3.47e-8) |
-| SmolLM2 U · N | 8.96e-5 | 3.108 | -1.60 | 0.146 | 0.563 | 0.428 | 41.58 (0.120) |
-| SmolLM2 U · PC | 7.66e-5 | 3.617 | -1.49 | 0.166 | 2.71 | 0.078 | 29.04 (0.617) |
+| GPT-2 P · norms | 0.00025729 | 1.8917 | 2.7035 | 0.008803 | 33.372 | 0.00078137 | 7.53 (1) |
+| GPT-2 P · PCs | 0.00073265 | 1.8179 | -4.9911 | 5.8015e-06 | 34262 | 1.3109e-11 | 92.097 (9.9582e-08) |
+| GPT-2 U · norms | 1.2742e-06 | 3.3557 | 0.18887 | 0.88182 | 0.77043 | 0.83359 | 40.861 (0.13546) |
+| GPT-2 U · PCs | 4.123e-05 | 3.5934 | 1.0788 | 0.32878 | 1.3668 | 0.32646 | 33.768 (0.38202) |
+| Qwen P · norms | 0.001205 | 2.9455 | -5.8286 | 8.1676e-09 | 1.2598e+07 | 2.0823e-19 | 64.183 (0.00062728) |
+| Qwen P · PCs | 0.0001343 | 2.7319 | 1.9498 | 0.066239 | 6.6601 | 0.0087124 | 65.995 (0.00037727) |
+| Qwen U · norms | 4.0006e-05 | 3.5034 | -1.0612 | 0.31772 | 1.6867 | 0.1057 | 23.343 (0.86722) |
+| Qwen U · PCs | 0.00027997 | 3.6183 | -2.8095 | 0.0057655 | 51.556 | 0.00013792 | 36.21 (0.27848) |
+| SmolLM2 P · norms | 0.0010946 | 2.7744 | -5.5608 | 5.4674e-08 | 4.7363e+06 | 4.4543e-14 | 80.142 (5.2209e-06) |
+| SmolLM2 P · PCs | 0.0017177 | 2.8078 | 6.9428 | 8.9899e-12 | 2.6499e+09 | 3.4917e-16 | 86.333 (6.9467e-07) |
+| SmolLM2 U · norms | 0.00016203 | 3.0285 | -2.1269 | 0.046602 | 2.3614 | 0.081537 | 35.564 (0.30408) |
+| SmolLM2 U · PCs | 0.00072027 | 3.5489 | -4.5094 | 1.173e-05 | 16582 | 1.4894e-08 | 61.078 (0.0014625) |
 
-Four pretrained binary probes exceed the single-test e-value threshold 20 at 5%. GPT-2 norms give nominal $p_F=0.0207$ but $E_{\rm cond}=17.02$. All six untrained binary probes have $p_F>0.1$ and $E_{\rm cond}<3$, and all six untrained ternary tails exceed 0.1. Five pretrained ternary tails are small. The remaining GPT-2 norm fit has held-out four-site error $1.70\times10^{-8}$ after 8,000 sweeps against a $10^{-14}$ target. Sparse tables also limit the chi-square approximation. The receipt contains no stratified ternary test. The same mixture caveat applies to every pooled $G^2$.
+Five pretrained probes exceed the single-test threshold of 20 at 5%, including GPT-2 norms. Two untrained PC probes also exceed it (Qwen and SmolLM2). The four headline probes are those highlighted in v1.0.0. We keep that set fixed across splits. The held-out GPT-2 pretrained ternary norm fit has four-site error 4.4129e-09 after 8,000 sweeps against a target of $10^{-14}$. Sparse tables limit the chi-square approximation. The receipt contains no stratified ternary test.
 
 **Stratification and conditional variation.** Within stratum $s$ let $d_s=-\mathbb E_0 k_s$ and $v_s=\operatorname{Var}_0 k_s$. The receipt combines exact conditional moments in a Mantel–Haenszel score and combines conditional likelihood ratios on the log scale,
 
@@ -871,43 +877,50 @@ $$
 
 The two-sided MH tail $2\Phi(-|z_{\rm MH}|)$ is a normal approximation. The conditional products use finite sums. $E_g$ applies the single pooled training tilt to every stratum. $E_s$ below denotes the **product** using separate training tilts $\widehat\psi_s$ instead. Both test order at most four within every stratum, with different alternatives. A small $E_g$ can reflect an unsuitable common direction. SD measures how much conditional variation remains for a shift test. Power also depends on the alternative.
 
-**Token frequency alone (`tok_freq_quintiles_5`).** Count each token ID at position 32 on the training half. Assign evaluation tokens their frozen counts (zero for unseen IDs), then apply training quintile cutpoints. Ties need not give equal groups. No hidden states enter this stratifier. The shifts compare the pooled numerator with $D$ after conditioning. We report the reduction in absolute shift as $1-|D|/|d_{\rm pooled}|$.
+**Token frequency alone (`tok_freq_quintiles_5`).** Count each token ID at position 32 on the training half. Assign evaluation tokens their frozen counts (zero for unseen IDs), then apply training quintile cutpoints. Ties need not give equal groups. No hidden states enter this stratifier. The shifts compare the pooled numerator with $D$ after conditioning. The table shows the four headline comparisons at full precision. The next table includes all controls.
+
+| Pretrained probe | $p_F$ | Pooled $E$ | Token MH $z$ | MH $p$ | Token $E_g$ | Token $E_s$ |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| GPT-2 PCs | 5.8015150036936765e-06 | 34262.04844270069 | -1.0313075575830188 | 0.3023966153727544 | 1.1681359622155487 | 1.2079163713470624 |
+| Qwen norms | 8.167610977884427e-09 | 12597893.127773067 | -1.868499341626752 | 0.061692501812120534 | 0.002225007345666794 | 44.79194257165796 |
+| SmolLM2 norms | 5.467357356338697e-08 | 4736275.911306459 | -2.5125524329009483 | 0.011986129199961984 | 3.98986176840895 | 2.0320748022718194 |
+| SmolLM2 PCs | 8.989912539504736e-12 | 2649855626.4689794 | 0.757981901473279 | 0.4484618175424465 | 0.6650175773213491 | 0.32437021066892396 |
 
 | Model · probe | Shift before | Shift after | SD | $z_{\rm MH}$ | $p$ | $E_g$ | $E_s$ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| GPT-2 P · N | +4.646 | +2.315 | 1.826 | +1.27 | 0.205 | 1.04 | 8.09 |
-| GPT-2 P · PC | -14.361 | +0.006 | 1.103 | +0.01 | 0.996 | 0.0526 | 0.146 |
-| GPT-2 U · N | +3.483 | +4.254 | 3.311 | +1.28 | 0.199 | 0.266 | 0.659 |
-| GPT-2 U · PC | +1.137 | -0.617 | 3.096 | -0.20 | 0.842 | 0.944 | 0.499 |
-| Qwen P · N | -18.113 | -2.239 | 2.489 | -0.90 | 0.368 | 2.36e-5 | 391.86 |
-| Qwen P · PC | +5.046 | +1.458 | 1.182 | +1.23 | 0.218 | 0.595 | 4.12 |
-| Qwen U · N | -5.811 | -5.539 | 3.538 | -1.57 | 0.117 | 2.54 | 0.744 |
-| Qwen U · PC | -2.284 | -2.260 | 3.665 | -0.62 | 0.537 | 0.282 | 0.256 |
-| SmolLM2 P · N | -15.240 | -5.192 | 2.407 | -2.16 | 0.031 | 0.134 | 1.07 |
-| SmolLM2 P · PC | +14.052 | -0.943 | 1.049 | -0.90 | 0.369 | 0.0123 | 1.45 |
-| SmolLM2 U · N | -4.976 | -4.827 | 3.093 | -1.56 | 0.119 | 0.573 | 0.0114 |
-| SmolLM2 U · PC | -5.388 | -5.195 | 3.576 | -1.45 | 0.146 | 2.6 | 2.46 |
+| GPT-2 P · norms | 5.1143 | 3.4331 | 1.7734 | 1.9359 | 0.05288 | 6.3619 | 0.0063255 |
+| GPT-2 P · PCs | -9.0735 | -0.92025 | 0.89232 | -1.0313 | 0.3024 | 1.1681 | 1.2079 |
+| GPT-2 U · norms | 0.63379 | 2.8583 | 3.2292 | 0.88516 | 0.37607 | 0.53849 | 0.042363 |
+| GPT-2 U · PCs | 3.8765 | 3.1487 | 3.0495 | 1.0325 | 0.30183 | 1.296 | 0.67111 |
+| Qwen P · norms | -17.168 | -4.6175 | 2.4712 | -1.8685 | 0.061693 | 0.002225 | 44.792 |
+| Qwen P · PCs | 5.3268 | 2.4619 | 1.2006 | 2.0505 | 0.040312 | 4.2296 | 0.40303 |
+| Qwen U · norms | -3.7178 | -3.558 | 3.4944 | -1.0182 | 0.30858 | 1.5938 | 0.40329 |
+| Qwen U · PCs | -10.166 | -9.9424 | 3.5858 | -2.7727 | 0.0055589 | 46.572 | 104.16 |
+| SmolLM2 P · norms | -15.428 | -5.902 | 2.349 | -2.5126 | 0.011986 | 3.9899 | 2.0321 |
+| SmolLM2 P · PCs | 19.494 | 0.8287 | 1.0933 | 0.75798 | 0.44846 | 0.66502 | 0.32437 |
+| SmolLM2 U · norms | -6.4414 | -6.5094 | 3.0065 | -2.1652 | 0.030376 | 2.389 | 0.070825 |
+| SmolLM2 U · PCs | -16.004 | -15.351 | 3.5083 | -4.3755 | 1.2116e-05 | 9929.3 | 27945 |
 
-For **GPT-2 PCs** the absolute shift falls 99.96%, with $z$ moving from $-6.79$ to $+0.01$ and $E_g=0.053$ rounded. For **Qwen norms** it falls 87.6% with 83.2% of the original SD retained. For **SmolLM2 PCs** it reverses sign and falls 93.3% in magnitude. For **SmolLM2 norms** it falls 65.9% with 85.8% of the SD retained. The last score still gives nominal $p=0.031$ but $E_g=0.134$. The PC comparisons retain only 52.2% and 37.6% of their original SD for GPT-2 and SmolLM2, respectively. These percentages quantify changes in count shifts or SD. They cannot be interpreted as fractions of information explained.
+Strict deduplication preserves the three main findings. The four headline probes yield large pooled e-values. Token-frequency conditioning attenuates all four under the global tilt (Confound #8), and Qwen norms retain evidence under separate tilts. In the primary split, all four $E_g$ fall below 20 and two remain above one. For Qwen norms, the highest-frequency bin contributes 5.172 to $\log E_s=3.802$. The other bins together contribute a negative log ratio. This concentration suggests heterogeneity across bins. It does not identify a causal mechanism.
 
-**What survives.** The four large pooled e-values all fall below one under the common tilt. Qwen norms give $E_s=391.86$ with separate tilts. The two highest frequency bins have opposing $z$ values of $+2.41$ and $-3.73$ with within-bin Fisher probabilities 0.0269 and 0.000612. The highest bin alone contributes $+6.56$ to $\log E_s=5.97$. Cancellation and heterogeneous effects therefore matter. The collapse concerns a common predictive direction. It does not show that fifth-order terms vanish within all bins. Even the order-four null allows strong lower-order dependence.
+**Paired split sensitivity.** For seeds 20261215 through 20261225 we refit the four headline pretrained probes on matched splits of the 28,205 common articles (14,102 training and 14,103 evaluation). Token-frequency conditioning gave $E_g < E_{\rm pooled}$ in **44/44** comparisons. Pooled $E\ge20$ in **40/44**, compared with $E_g\ge20$ in **4/44**. For Qwen norms, separate tilts gave $E_s\ge20$ in **7/11** splits. Only **1/11** splits had all four $E_g<1$. These overlapping resplits measure sensitivity to the split rather than independent population replication.
 
-**Norm and joint strata.** `norm_deciles_10` uses ten training deciles of the total centered norm. `joint_norm5_x_tok3_15` crosses norm quintiles with token-frequency tertiles. The rule requiring at least 20 held-out observations leaves 14 joint strata for pretrained GPT-2 (13 held-out observations excluded) and 15 elsewhere. A dash means zero conditional variance. The receipt assigns $z=0,p=1$ by convention in that case.
+**Norm and joint strata.** `norm_deciles_10` uses ten training deciles of the total centered norm. `joint_norm5_x_tok3_15` crosses norm quintiles with token-frequency tertiles. The rule requiring at least 20 held-out observations leaves 14 joint strata for pretrained GPT-2 (11 training and 12 held-out observations excluded) and 15 elsewhere.
 
-| Model · probe | Norm SD | Norm $z$ ($p$) | Norm $E_g$ | Joint SD | Joint $z$ ($p$) | Joint $E_g$ |
+| Model · probe | Norm SD | Norm $E_g$ | Norm $E_s$ | Joint SD | Joint $E_g$ | Joint $E_s$ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
-| GPT-2 P · N | 0.220 | +0.23 (0.818) | 1.04 | 1.573 | +1.30 (0.195) | 1.57 |
-| GPT-2 P · PC | 0.663 | -2.07 (0.039) | 5.56 | 0.722 | -0.26 (0.794) | 0.395 |
-| GPT-2 U · N | 0.000 | — | 1 | 0.000 | — | 1 |
-| GPT-2 U · PC | 3.525 | +0.26 (0.791) | 0.667 | 3.162 | -0.32 (0.751) | 1.01 |
-| Qwen P · N | 0.125 | +0.13 (0.899) | 0.881 | 0.950 | +0.27 (0.788) | 0.0923 |
-| Qwen P · PC | 1.721 | -2.70 (0.00687) | 3.67 | 1.279 | -1.23 (0.220) | 1.5 |
-| Qwen U · N | 0.236 | -0.16 (0.876) | 1.01 | 0.450 | -0.63 (0.530) | 1.06 |
-| Qwen U · PC | 3.242 | +0.38 (0.706) | 0.0557 | 3.232 | +0.44 (0.661) | 0.05 |
-| SmolLM2 P · N | 0.098 | -0.10 (0.921) | 1.01 | 0.863 | -1.17 (0.241) | 2.77 |
-| SmolLM2 P · PC | 1.140 | +2.38 (0.018) | 23 | 0.500 | +0.81 (0.419) | 1.54 |
-| SmolLM2 U · N | 0.000 | — | 1 | 0.663 | -0.79 (0.427) | 0.944 |
-| SmolLM2 U · PC | 2.564 | +0.43 (0.665) | 0.565 | 2.565 | +0.64 (0.523) | 0.487 |
+| GPT-2 P · norms | 0 | 1 | 1 | 1.491 | 10.467 | 3.3515 |
+| GPT-2 P · PCs | 0.30716 | 43.431 | 162.08 | 0.4516 | 2.7255 | 1.8362 |
+| GPT-2 U · norms | 0.17332 | 1.0048 | 0.15058 | 0.29597 | 1.0151 | 1.0581 |
+| GPT-2 U · PCs | 3.4581 | 1.5516 | 1.1893 | 3.1101 | 0.83723 | 0.085694 |
+| Qwen P · norms | 0.29628 | 1.0096 | 0.76156 | 0.86997 | 16.216 | 3.2254 |
+| Qwen P · PCs | 1.8074 | 0.050747 | 26.063 | 1.0611 | 0.36673 | 2.811 |
+| Qwen U · norms | 0.28632 | 1.024 | 0.34391 | 0.38922 | 1.3505 | 1.3357 |
+| Qwen U · PCs | 3.2218 | 6.0851 | 1.4997 | 3.2065 | 5.1634 | 13.3 |
+| SmolLM2 P · norms | 0.075879 | 1.0049 | 0.91937 | 0.75149 | 2.0402 | 0.41732 |
+| SmolLM2 P · PCs | 1.1424 | 13.456 | 4.6547 | 0.87972 | 14.455 | 0.27282 |
+| SmolLM2 U · norms | 0 | 1 | 1 | 0.61459 | 1.0654 | 0.81736 |
+| SmolLM2 U · PCs | 2.4496 | 183.02 | 0.011098 | 2.497 | 334.17 | 6.8808 |
 
 For centered vector $h$ with five blocks $h_j$ and unused tail $r$, Pythagoras gives
 
@@ -915,36 +928,36 @@ $$
 \sum_{j=1}^5\lVert h_j\rVert^2+\lVert r\rVert^2=\lVert h\rVert^2 .
 $$
 
-Block width is $\lfloor d/5\rfloor$. The five squares sum exactly to the full squared norm for SmolLM2 ($d=960$). Qwen ($896$) and GPT-2 ($768$) leave one and three coordinates respectively. Narrow total-norm bins constrain the same quantities being tested, often leaving few feasible parity moves. Pretrained Qwen and SmolLM2 norm SDs fall from 2.990 and 2.805 to just 0.125 and 0.098. These near-degenerate comparisons carry much less information than token stratification. The PC probes behave differently, including $E_g=22.97$ for SmolLM2 and $E_s=21.93$ for GPT-2 under norm deciles. No joint comparison crosses 20 under either tilt. Nondegenerate joint MH tails range from 0.1949 to 0.7938, with reduced SD throughout.
+Block width is $\lfloor d/5\rfloor$. The five squares sum exactly to the full squared norm for SmolLM2 ($d=960$). Qwen ($896$) and GPT-2 ($768$) leave one and three coordinates respectively. Narrow total-norm bins constrain the same quantities being tested, often leaving few feasible parity moves. The small conditional SDs for Qwen and SmolLM2 norms limit the interpretation of attenuation under norm stratification. The PC probes can retain evidence under this design. For comparison, the historical v1.0.0 SmolLM2 pretrained PC global product under norm deciles rounds to 22.96.
 
-**Latent-class comparison (`fable_test_b_latent_class`).** Fit a mixture of $M=2$ or $3$ independent Bernoulli products by EM on training counts only, using 20 deterministic restarts per fit,
+**Latent-class comparison.** Fit a mixture of $M=2$ or $3$ independent Bernoulli products by EM on training counts only, using 20 deterministic restarts per fit,
 
 $$
 P_M(x)=\sum_{c=1}^M\pi_c\prod_{j=1}^5\theta_{cj}^{x_j}(1-\theta_{cj})^{1-x_j}.
 $$
 
-The fitted law predicts $I_5^{(M)}$ in nats and $\psi_M=\sum_x s_x\log P_M(x)$. The evaluation tilt uses the half-count convention. We compare log odds because the receipt codes the raw parity mean differently for the observed and fitted laws (`gamma_eval` uses $\prod_j(2x_j-1)=-s_x$ and `gamma_lc` uses $s_x$). Each $p_M$ column below gives the exact conditional Fisher probability for the frozen prediction $\psi=\psi_M$, a test of that one contrast. It does not test the entire mixture family or global optimality of the EM fit.
+The fitted law predicts $I_5^{(M)}$ in nats and $\psi_M=\sum_x s_x\log P_M(x)$. The evaluation tilt uses the half-count convention. Each $p_M$ column below gives the exact conditional Fisher probability for the frozen prediction $\psi=\psi_M$, a test of that one contrast. It does not test the entire mixture family or global optimality of the EM fit.
 
 | Model · probe | Eval $I_5$ | Eval $\widehat\psi$ | $I_5^{(2)}$ | $\psi_2$ | $p_2$ | $I_5^{(3)}$ | $\psi_3$ | $p_3$ |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| GPT-2 P · N | 0.000198 | 1.24 | 0.000673 | -3.06 | 2.51e-16 | 0.000265 | 1.44 | 0.796 |
-| GPT-2 P · PC | 0.00142 | -2.78 | 6.16e-8 | -0.013 | 2.37e-10 | 2.53e-6 | -0.0973 | 7.82e-10 |
-| GPT-2 U · N | 3.58e-5 | 0.297 | 5.27e-6 | 0.116 | 0.560 | 3.54e-6 | -0.0938 | 0.191 |
-| GPT-2 U · PC | 3.36e-6 | 0.0853 | 4.86e-8 | 0.0101 | 0.785 | 3.29e-6 | -0.0838 | 0.583 |
-| Qwen P · N | 0.00127 | -2.02 | 4.34e-5 | -0.369 | 1.17e-6 | 0.00031 | -1.01 | 0.00279 |
-| Qwen P · PC | 0.000122 | 0.697 | 2.3e-7 | -0.0237 | 0.063 | 0.000108 | -0.561 | 0.00088 |
-| Qwen U · N | 9.29e-5 | -0.462 | 6.19e-6 | -0.119 | 0.259 | 2.26e-5 | -0.227 | 0.480 |
-| Qwen U · PC | 1.33e-5 | -0.168 | 6.22e-7 | 0.0362 | 0.498 | 4.23e-6 | -0.0946 | 0.892 |
-| SmolLM2 P · N | 0.00102 | -1.93 | 6.4e-5 | 0.482 | 3.08e-11 | 2.51e-6 | 0.0948 | 2.72e-8 |
-| SmolLM2 P · PC | 0.000874 | 1.79 | 8.66e-5 | -0.449 | 6.38e-10 | 0.000419 | 1.04 | 0.049 |
-| SmolLM2 U · N | 8.96e-5 | -0.516 | 0.00144 | -2.11 | 1.09e-6 | 2.25e-6 | 0.082 | 0.076 |
-| SmolLM2 U · PC | 7.66e-5 | -0.412 | 2.09e-17 | -1.63e-7 | 0.166 | 3.19e-6 | 0.083 | 0.096 |
+| GPT-2 P · norms | 0.00025729 | 1.4243 | 0.00068968 | -3.0345 | 8.4078e-17 | 0.00021637 | 1.2853 | 0.7969 |
+| GPT-2 P · PCs | 0.00073265 | -2.1809 | 1.041e-08 | 0.0053333 | 5.524e-06 | 7.3571e-07 | -0.050757 | 9.2078e-06 |
+| GPT-2 U · norms | 1.2742e-06 | 0.056258 | 3.1975e-06 | -0.089361 | 0.65555 | 2.2443e-05 | -0.2349 | 0.3706 |
+| GPT-2 U · PCs | 4.123e-05 | 0.30018 | 1.9181e-11 | -0.00020062 | 0.32877 | 5.7502e-06 | -0.11103 | 0.1633 |
+| Qwen P · norms | 0.001205 | -1.9791 | 5.405e-05 | -0.41428 | 5.1289e-06 | 0.00034754 | -1.0784 | 0.010676 |
+| Qwen P · PCs | 0.0001343 | 0.71323 | 1.9192e-07 | -0.021454 | 0.065684 | 1.4864e-05 | -0.20542 | 0.016828 |
+| Qwen U · norms | 4.0006e-05 | -0.30289 | 9.3673e-06 | -0.14732 | 0.66757 | 3.3978e-05 | -0.27975 | 1 |
+| Qwen U · PCs | 0.00027997 | -0.77645 | 1.2219e-08 | 0.0050742 | 0.0056921 | 6.2542e-07 | -0.036439 | 0.0086848 |
+| SmolLM2 P · norms | 0.0010946 | -2.0003 | 5.1797e-05 | 0.43509 | 2.2824e-11 | 1.1864e-05 | 0.20737 | 2.1509e-09 |
+| SmolLM2 P · PCs | 0.0017177 | 2.483 | 0.00011421 | -0.51529 | 1.1133e-16 | 0.00041091 | 1.0226 | 8.1257e-05 |
+| SmolLM2 U · norms | 0.00016203 | -0.70356 | 0.0013609 | -2.0612 | 6.1174e-05 | 1.9898e-05 | -0.24446 | 0.18639 |
+| SmolLM2 U · PCs | 0.00072027 | -1.2691 | 7.8808e-12 | -0.00012977 | 1.173e-05 | 6.1824e-05 | -0.36502 | 0.0018876 |
 
-For the four large pooled results the fitted mixtures reproduce only part of the observed divergence. The three-class prediction reaches about 24% of Qwen norm $I_5$ and 48% of SmolLM2 PC $I_5$, but less than 1% for GPT-2 PCs and SmolLM2 norms. Both fits predict the wrong tilt sign for SmolLM2 norms. Conversely, the three-class GPT-2 norm tilt is compatible with evaluation ($p=0.796$). A two- or three-state product mixture is more restrictive than grouping by an observed lexical covariate and allowing arbitrary lower-order structure within groups. The five-bin result motivates richer input mixtures. It does not identify a unique cause or test a continuous-frequency model.
+The fitted mixtures restrict each class to independent coordinates. Frequency stratification allows arbitrary lower-order structure within groups. These comparisons cannot identify a unique cause or test a continuous-frequency model.
 
 **Why random weights are limited controls.** Exact simultaneous bit-flip symmetry $p(x)=p(1-x)$ forces $\psi=0$ for a positive binary law because complementary cells have opposite parity on five sites. Approximate symmetry away from zero can thus give small $I_5$ in random-weight models. Median balance alone does not imply this symmetry, especially for norms. The untrained rows give a useful baseline, but training can change sensitivity to lexical frequency. They cannot exclude input mixing in a trained representation.
 
-The [verifier](python/verify_empirical_receipts.py) recomputes binary tests from the three 32-cell tables, checks the products and scores from `per_stratum` and reconstructs mixture predictions from the fitted parameters. The receipt omits article identifiers, within-stratum count tables and ternary counts. Neither input extraction nor those individual conditional tables can be reconstructed from the summaries. All comparisons here are exploratory across probes, strata and prediction rules.
+The [verifier](python/verify_empirical_receipts.py) enumerates the pooled and within-stratum binary tables, checks both products and reconstructs the fitted mixture predictions. It recomputes sensitivity counters from the per-seed e-values. The receipt omits resplit counts and ternary cell tables. Repeating extraction requires the source corpus and models. All comparisons are exploratory across probes, strata and prediction rules.
 
 ## 9. Structural controls and interpretation
 
@@ -975,7 +988,7 @@ The population counterexample and the empirical contrast have different logical 
 
 Our human evidence is limited to **macroscopic scalp EEG and whole-cortex BOLD fMRI summaries**. It places no bound on single-neuron microcircuits, intracellular dynamics or behavior outside the observed conditions. A reference change, a hemodynamic low-pass filter and a hidden-layer projection each define a different observation of a system. The model tests use either consecutive positions or distinct articles and a small set of weight realizations, without independent training replicates. Neither comparing nominal probabilities nor subtracting surrogate $z$ scores constitutes a direct between-system test. A stronger comparison would match record lengths, sampling and probe definitions and estimate variation over people, texts and independently trained models.
 
-Sections 4.7 and 8.5 identify two distinct problems. Counting temporally dependent positions can make an instantaneous order claim look compelling under a phase comparison. Moving to one observation per article addresses that problem. It still leaves the distribution of words being pooled. The held-out GPT-2 PC and Qwen norm e-values exceed $10^7$ against their pooled order-four nulls. The same training tilts lose support after grouping by input token frequency. Qwen's separate tilts retain evidence and SmolLM2 norms retain a nominal score. These findings are compatible with common inputs and heterogeneous conditional structure.
+Sections 4.7 and 8.5 identify two distinct problems. Counting temporally dependent positions can make an instantaneous order claim look compelling under a phase comparison. Moving to one observation per article addresses that problem. It still leaves the distribution of words being pooled. In the article audit, token-frequency conditioning attenuates the four headline pooled e-values under the same training tilts. Separate tilts retain evidence for Qwen norms. These findings are compatible with common inputs and heterogeneous conditional structure.
 
 An order claim therefore needs a specified observation map, sampling unit, conditioning variables and reference law. An irreducible term in the observed distribution does not identify a five-part computational mechanism, synergy in an information decomposition or a boundary between biological and artificial systems.
 
@@ -1029,9 +1042,9 @@ Under $\operatorname{rank}A\le N$, $\operatorname{rank}B^\Gamma\le N$ and $\|A+B
 
 ## Appendix B. Formal verification inventory
 
-The 92 standalone Lean v4.34.1 files comprise 51 [companion dependencies](lean/deps) and 41 Track B modules. Four core files and nine [Astra 62 modules](lean/astra62) contribute 44 checks. Nine [Astra 63 modules](lean/astra63) add 17, ten [Astra 64 modules](lean/astra64) add 21 and nine [Astra 65 modules](lean/astra65) add 29 (10 `Bags` and 19 `Ghost`). All [111 unique unconditional standard-axiom theorems](receipts/lean_111_unconditional.stdout), including supporting lemmas, list exactly `[propext, Classical.choice, Quot.sound]`. Mathematical hypotheses remain explicit in the statements. No proof placeholders or extra axioms are required.
+The 92 standalone Lean v4.34.1 files comprise 51 [companion dependencies](lean/deps) and 41 Track B modules. Four core files and nine [source geometry modules](lean/astra62) contribute 44 checks. Nine [ternary contrasts modules](lean/astra63) add 17, ten [parity and stability modules](lean/astra64) add 21 and nine [memory and document tests modules](lean/astra65) add 29 (10 `Bags` and 19 `Ghost`). All [111 unique unconditional standard-axiom theorems](receipts/lean_111_unconditional.stdout), including supporting lemmas, list exactly `[propext, Classical.choice, Quot.sound]`. Mathematical hypotheses remain explicit in the statements. No proof placeholders or extra axioms are required.
 
-Compilation treated warnings as errors using Mathlib `d13f23b723b8a846827a245b89c10fc7d3f11612` and the OpenAI project [27]. [Independent kernel replay](receipts/leanchecker.stdout) covers **41/41 `leanchecker` core modules**, including files that only define proof targets. The [Astra 63](receipts/astra63_lean_17.stdout), [Astra 64](receipts/astra64_lean_21.stdout) and [Astra 65](receipts/astra65_lean_29.stdout) control logs record rejection of 16, 24 and 30 deliberately altered target types, respectively. These checks test whether the proofs match the intended statements. The rank bounds follow by linear algebra from the checked identities. The sharpness limits in §4.6 and numerical applications are separate arguments.
+Compilation treated warnings as errors using Mathlib `d13f23b723b8a846827a245b89c10fc7d3f11612` and the OpenAI project [27]. [Independent kernel replay](receipts/leanchecker.stdout) covers **41/41 `leanchecker` core modules**, including files that only define proof targets. The [Ternary contrasts](receipts/astra63_lean_17.stdout), [Parity and stability](receipts/astra64_lean_21.stdout) and [Memory and document tests](receipts/astra65_lean_29.stdout) control logs record rejection of 16, 24 and 30 deliberately altered target types, respectively. These checks test whether the proofs match the intended statements. The rank bounds follow by linear algebra from the checked identities. The sharpness limits in §4.6 and numerical applications are separate arguments.
 
 | Source | Checked declaration | Content |
 |---|---|---|
@@ -1148,7 +1161,7 @@ Compilation treated warnings as errors using Mathlib `d13f23b723b8a846827a245b89
 | [Chain65](lean/astra65/Chain65.lean) | `Ghost.two` | For two emissions with the given transition the kernel mean is $a^n$ |
 
 <details>
-<summary>Astra 65 · all 29 Lean declaration signatures</summary>
+<summary>Memory and document tests · all 29 Lean declaration signatures</summary>
 
 The headers below reproduce the source binders and result types with proofs omitted. The named propositions expand in [TestGoal65](lean/astra65/TestGoal65.lean), [MemoryGoal65](lean/astra65/MemoryGoal65.lean) and [ChainGoal65](lean/astra65/ChainGoal65.lean).
 
@@ -1266,15 +1279,17 @@ In the table, `Best` records metricity, diameter, quartet gap, a specified tour 
 
 ## Appendix C. Numerical audit
 
-The [empirical verifier](python/verify_empirical_receipts.py) checks **19/19 empirical JSON receipts**. For §8.5 it checks integer counts and cellwise train-plus-evaluation totals, evaluates log factorials by `math.lgamma`, enumerates the feasible binary tables and solves the binary entropy projection by bisection. Recomputed values must agree with the archived floating-point calculation to absolute error below $10^{-10}$. This tolerance measures agreement between floating-point implementations. The accuracy of the underlying e-value requires a separate check. Stratified comparisons start from the saved conditional moments and log ratios. Fitted latent-class parameters are inputs to the prediction checks. The separate GPU transform check in `results/check.json` is outside the empirical count.
+The [empirical verifier](python/verify_empirical_receipts.py) checks **20/20 empirical JSON receipts**. For §8.5 it checks integer counts and cellwise train-plus-evaluation totals, evaluates log factorials by `math.lgamma`, enumerates the feasible binary tables and solves the binary entropy projection by bisection. Recomputed values must agree with the archived floating-point calculation to absolute error below $10^{-10}$. This tolerance measures agreement between floating-point implementations. The accuracy of the underlying e-value requires a separate check. The clean stratified replay starts from integer cell counts. The historical replay starts from saved conditional moments and log ratios. Fitted latent-class parameters are inputs to the prediction checks. The separate GPU transform check in `results/check.json` is outside the empirical count.
 
-We independently checked the binary calculations starting from the exact integer multinomial coefficient $W(0)=n!w(0)$ and stepping to adjacent tables with
+For the historical v1.0.0 receipt, we independently checked the binary calculations starting from the exact integer multinomial coefficient $W(0)=n!w(0)$ and stepping to adjacent tables with
 
 $$
 W(k+1)=W(k)\frac{\prod_{s_x=-1}n_x(k)}{\prod_{s_x=1}(n_x(k)+1)}.
 $$
 
 Exchanging the parity classes gives the backward step. These exact integer weights are proportional to $w(k)$. We used the ratio of products of $2n_x^{\rm train}+1$ over even and odd cells to evaluate the tilt factor at 55 decimal digits. Across 24 binary tables the largest absolute Fisher probability difference was below $1.1\times10^{-12}$. Across 12 held-out e-values the largest relative difference was below $2.9\times10^{-12}$, corresponding to absolute differences up to $0.00057$ on the original scale.
+
+For v1.0.1 we repeated the integer-weight check on the primary split. Across 24 pooled binary tables (evaluation and combined), the largest absolute Fisher probability difference was below $1.14\times10^{-12}$. Across 12 held-out e-values, the largest relative difference was below $5.57\times10^{-12}$ and the largest absolute difference was about 0.00413. Exponentiation can amplify a small log-scale error on the original scale. These comparisons use 55-digit arithmetic for the tilt and differ from the binary64 replay criterion above.
 
 ### C.1 What the diagnostics measure
 

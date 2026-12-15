@@ -8,26 +8,26 @@ authors:
     affiliation: "Ainders"
   - name: "Ainders Math Lab"
     website: "https://www.ainders.dk"
-version: "1.0.0"
+version: "1.0.1"
 date-released: "2026-12-15"
 repository-code: "https://github.com/joangorting/ainders-higher-order-brain-llm-geometry"
 license: MIT
 abstract: >-
-  Two positive laws can share every pair marginal and zero O-information while differing
-  in interaction order. We show what four-site matching identifies and audit eight
-  confounds in four human cohorts (257 participants) and three language models. A
-  stationary example has fifth-order temporal dependence despite zero instantaneous
-  fifth-order divergence. We derive an exact conditional test for independent binary
-  observations. With one fixed position per eligible article from 28,954 WikiText-103
-  inputs, held-out e-values reach 3.16e+8 for GPT-2 PCs and 7.32e+7 for Qwen2.5 norms.
-  Stratifying by training-set token frequency reduces these common-tilt products to
-  0.053 and 2.36e-5. The two large SmolLM2 results also fall below one. Separate
-  frequency-bin tilts retain evidence for Qwen norms (391.86). The observations support
-  sensitivity to input mixing without identifying a causal mechanism. The 92 standalone
-  Lean v4.34.1 files include 51 dependencies and 41 core modules. Verification covers
-  111 unique unconditional standard-axiom theorems, 41/41 leanchecker core modules and
-  19/19 empirical JSON receipts. The 29 Astra 65 theorems concern temporal dependence
-  and independent-document e-values. The conditional test is derived on paper.
+  Two positive laws can share every pair marginal and zero O-information while
+  differing in interaction order. We show what four-site matching identifies and
+  audit eight confounds in four human cohorts (257 participants) and three
+  language models. A stationary example has fifth-order temporal dependence
+  despite zero instantaneous fifth-order divergence. We derive an exact
+  conditional test for independent binary observations. The v1.0.1 audit samples
+  one fixed position per article from 28,230 distinct eligible WikiText-103
+  paragraphs. Token-frequency conditioning attenuates all four headline pooled
+  binary e-values under a common training tilt in 44 of 44 paired comparisons.
+  Separate tilts retain evidence for Qwen norms in 7 of 11 overlapping splits at
+  the threshold of 20. The 92 standalone Lean v4.34.1 files include 51
+  dependencies and 41 core modules. Verification covers 111 unique unconditional
+  standard-axiom theorems, 41/41 leanchecker core modules and 20/20 empirical JSON
+  receipts. Twenty-nine theorems concern temporal dependence and
+  independent-document e-values. The conditional test is derived on paper.
 keywords:
   - interaction order
   - O-information
@@ -59,6 +59,6 @@ preferred-citation:
   publisher:
     name: "Ainders Math Lab"
   year: 2026
-  version: "1.0.0"
+  version: "1.0.1"
   license: CC-BY-4.0
-  url: "https://github.com/joangorting/ainders-higher-order-brain-llm-geometry/blob/v1.0.0/PAPER.md"
+  url: "https://github.com/joangorting/ainders-higher-order-brain-llm-geometry/blob/v1.0.1/PAPER.md"

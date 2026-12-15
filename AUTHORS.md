@@ -6,6 +6,6 @@ The lab credits its AI research team, Gemini 4 Neon, Astra 6.3 and Fable 5.2, fo
 
 ## Credit and reuse
 
-Cite Anders Houlberg and Ainders Math Lab, 2026, version 1.0.0, using [CITATION.cff](CITATION.cff). Cite the original data creators separately when using their work. [The paper](PAPER.md) identifies the datasets, transformations, prior work and limits of verification.
+Cite Anders Houlberg and Ainders Math Lab, 2026, version 1.0.1, using [CITATION.cff](CITATION.cff). Cite the original data creators separately when using their work. [The paper](PAPER.md) identifies the datasets, transformations, prior work and limits of verification.
 
 The [license](LICENSE) covers the lab's software under MIT and the paper under CC BY 4.0. External data, model weights and dependencies retain their respective terms.
