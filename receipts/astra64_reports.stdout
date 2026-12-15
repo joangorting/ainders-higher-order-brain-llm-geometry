@@ -1,0 +1,40 @@
+fmri_and_llm_results. I_conn[5], KL5_obs, (Omega(Q4)-Omega(P))/3 in nats.
+Human_fMRI_5Networks_Pooled 0.0016807376811 0.0016807376811 0.0016807376811
+GPT2_5DepthLayers_PC1 0.00098324497752 0.00098324497752 0.00098324497752
+GPT2_MiddleCore_L4_L8_PC1 0.00085101124388 0.00085033754664 0.0008511109799
+GPT2_Layer6_Top5_PCs_Uncorr 0.00079774213565 0.00079774213565 0.00079774213565
+GPT2_Layer1_Top5_PCs_Uncorr 0.00027852101543 8.3508052102e-05 0.00026126234471
+GPT2_Layer12_Top5_PCs_Uncorr 0.001485118037 0.001485118027 0.0014851180349
+GPT2_Layer6_5SubspaceNorms 0.002103003601 0.002103003601 0.002103003601
+llm_trained_vs_untrained. |Omega gap - 3 KL| > 1e-8: 3/12. Max 1.61781835e-06.
+qwen25_and_sensitivity_exact_ipf. 28 summaries, 499 surrogates per row, nominal tolerance 1e-13.
+Q2 above tolerance 0/28. All flagged rows record 2000 steps. Max error 8.08797473e-14.
+Q3 above tolerance 2/28. All flagged rows record 2000 steps. Max error 8.93628405e-08.
+  UNTRAINED_Qwen25_RealText__DepthPC1 K3 8.93628405e-08
+  UNTRAINED_Qwen25_RealText__MidCorePC1 K3 7.65823569e-08
+Q4 above tolerance 2/28. All flagged rows record 2000 steps. Max error 1.78197242e-07.
+  UNTRAINED_Qwen25_RealText__DepthPC1 K3 1.78197242e-07
+  UNTRAINED_GPT2_RealText__DepthPC1 K3 1.77258394e-08
+surr_max above tolerance 17/28. All flagged rows record 2000 steps. Max error 3.40533389e-07.
+  PRETRAINED_Qwen25_RealText__DepthPC1 K3 9.83454028e-08
+  PRETRAINED_Qwen25_RealText__DepthPC1 K2 8.71950202e-08
+  PRETRAINED_Qwen25_RealText__MidCorePC1 K3 8.109578e-08
+  PRETRAINED_Qwen25_RealText__MidCorePC1 K2 5.9520189e-08
+  PRETRAINED_Qwen25_ShufTokens__DepthPC1 K3 7.4137128e-08
+  PRETRAINED_Qwen25_ShufTokens__DepthPC1 K2 7.64325404e-08
+  PRETRAINED_Qwen25_ShufTokens__MidCorePC1 K3 4.43230979e-08
+  PRETRAINED_Qwen25_ShufTokens__MidCorePC1 K2 6.90135464e-08
+  UNTRAINED_Qwen25_RealText__DepthPC1 K3 3.40533389e-07
+  UNTRAINED_Qwen25_RealText__MidCorePC1 K3 2.56742231e-07
+  UNTRAINED_Qwen25_RealText__MidCorePC1 K2 1.80908569e-07
+  PRETRAINED_GPT2_RealText__DepthPC1 K3 1.5324504e-07
+  PRETRAINED_GPT2_RealText__DepthPC1 K2 6.05080006e-08
+  PRETRAINED_GPT2_RealText__MidCorePC1 K3 9.25788031e-08
+  PRETRAINED_GPT2_RealText__MidCorePC1 K2 9.5068122e-08
+  UNTRAINED_GPT2_RealText__DepthPC1 K3 3.75070288e-08
+  UNTRAINED_GPT2_RealText__MidCorePC1 K3 5.63885962e-08
+KL5 p <= 0.05 with surrogate maximum above tolerance: 8/12 rows.
+KL5 p <= 0.002 with surrogate maximum above tolerance: 6/9 rows.
+K2 rows: 11
+Pooled fMRI K3 Gamma in first and last summaries: -7.91621652e-06 0.00456363353.
+R_g printed in first summary: 0.6224304075340137

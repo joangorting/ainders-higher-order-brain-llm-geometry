@@ -1,0 +1,196 @@
+{
+  "max_ipf_errors": {
+    "2": 9.739431483524186e-14,
+    "3": 9.948986079422184e-14
+  },
+  "refs": {
+    "Ref0_Cz": {
+      "I_order_2": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.10131458345240496,
+          0.09452745038869104,
+          0.09035382979589635,
+          0.10126708898931014
+        ],
+        "baseline_median_fraction_of_TC": 0.9870821730575254,
+        "mod_minus_base_median": -0.021018316931964875,
+        "wilcoxon_mod_vs_base_p": 0.104156494140625,
+        "wilcoxon_rec_vs_mod_p": 0.05457305908203125
+      },
+      "I_order_3": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.001313057532824402,
+          0.0014203564004660052,
+          0.0010697216036001933,
+          0.001302351608198471
+        ],
+        "baseline_median_fraction_of_TC": 0.012122080869056678,
+        "mod_minus_base_median": -0.00027829475051710517,
+        "wilcoxon_mod_vs_base_p": 0.040130615234375,
+        "wilcoxon_rec_vs_mod_p": 0.12318801879882812
+      },
+      "I_order_4": {
+        "medians_Base_Mild_Mod_Rec": [
+          7.906979070959608e-05,
+          0.00010347102052765678,
+          7.764945958843583e-05,
+          7.331939329269233e-05
+        ],
+        "baseline_median_fraction_of_TC": 0.00084830110001311,
+        "mod_minus_base_median": -1.1114680343204952e-05,
+        "wilcoxon_mod_vs_base_p": 0.4653167724609375,
+        "wilcoxon_rec_vs_mod_p": 0.37359619140625
+      },
+      "I_order_5": {
+        "medians_Base_Mild_Mod_Rec": [
+          4.07044698302883e-06,
+          5.378719728277304e-06,
+          4.328283893961782e-06,
+          3.873528813258531e-06
+        ],
+        "baseline_median_fraction_of_TC": 4.837350423764572e-05,
+        "mod_minus_base_median": 3.241925172758897e-07,
+        "wilcoxon_mod_vs_base_p": 0.48996734619140625,
+        "wilcoxon_rec_vs_mod_p": 0.5152778625488281
+      },
+      "Omega_Q2": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.016737010342772862,
+          0.011447633167840365,
+          0.012633545838436788,
+          0.0172049121388973
+        ],
+        "mod_minus_base_median": -0.004963542981514024,
+        "wilcoxon_mod_vs_base_p": 0.104156494140625,
+        "wilcoxon_rec_vs_mod_p": 0.044559478759765625
+      },
+      "Omega_Q3": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.014741127936275689,
+          0.010480672736026264,
+          0.012013526688125609,
+          0.016183193581827737
+        ],
+        "mod_minus_base_median": -0.004659886075423003,
+        "wilcoxon_mod_vs_base_p": 0.104156494140625,
+        "wilcoxon_rec_vs_mod_p": 0.06628799438476562
+      },
+      "Omega_Q4": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.014476256677699695,
+          0.010280719908770664,
+          0.011851784057839154,
+          0.01602796837354603
+        ],
+        "mod_minus_base_median": -0.004541794966147705,
+        "wilcoxon_mod_vs_base_p": 0.104156494140625,
+        "wilcoxon_rec_vs_mod_p": 0.06628799438476562
+      },
+      "Omega_Q5": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.014465911205885362,
+          0.01026359324542625,
+          0.011818548691820752,
+          0.01601634778710448
+        ],
+        "mod_minus_base_median": -0.004579869718895679,
+        "wilcoxon_mod_vs_base_p": 0.104156494140625,
+        "wilcoxon_rec_vs_mod_p": 0.06628799438476562
+      }
+    },
+    "Ref1_CAR": {
+      "I_order_2": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.0677652827900852,
+          0.06399912368923566,
+          0.08446585618599745,
+          0.0708768285276733
+        ],
+        "baseline_median_fraction_of_TC": 0.9880894168771795,
+        "mod_minus_base_median": 0.016277863251015212,
+        "wilcoxon_mod_vs_base_p": 0.044559478759765625,
+        "wilcoxon_rec_vs_mod_p": 0.015972137451171875
+      },
+      "I_order_3": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.0005890782206581235,
+          0.0006680862785009012,
+          0.00042004055647826277,
+          0.0004852417471852277
+        ],
+        "baseline_median_fraction_of_TC": 0.009922658887939775,
+        "mod_minus_base_median": -0.00016162990411494604,
+        "wilcoxon_mod_vs_base_p": 0.060207366943359375,
+        "wilcoxon_rec_vs_mod_p": 0.76800537109375
+      },
+      "I_order_4": {
+        "medians_Base_Mild_Mod_Rec": [
+          8.314367133088751e-05,
+          8.287446396160192e-05,
+          6.423401912858395e-05,
+          6.721832023259822e-05
+        ],
+        "baseline_median_fraction_of_TC": 0.0011441967720853229,
+        "mod_minus_base_median": -7.761358312485811e-06,
+        "wilcoxon_mod_vs_base_p": 0.25792694091796875,
+        "wilcoxon_rec_vs_mod_p": 0.5152778625488281
+      },
+      "I_order_5": {
+        "medians_Base_Mild_Mod_Rec": [
+          5.314331374961512e-06,
+          6.321209289339436e-06,
+          3.3015954752357857e-06,
+          3.686009568681925e-06
+        ],
+        "baseline_median_fraction_of_TC": 8.471208376973198e-05,
+        "mod_minus_base_median": -2.3226197942705085e-06,
+        "wilcoxon_mod_vs_base_p": 0.044559478759765625,
+        "wilcoxon_rec_vs_mod_p": 0.76800537109375
+      },
+      "Omega_Q2": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.005437586580256948,
+          0.003443745526979569,
+          0.008991275798507559,
+          0.005549337035649415
+        ],
+        "mod_minus_base_median": 0.0028976110685619005,
+        "wilcoxon_mod_vs_base_p": 0.025821685791015625,
+        "wilcoxon_rec_vs_mod_p": 0.03234100341796875
+      },
+      "Omega_Q3": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.004979596582039392,
+          0.002913845053758024,
+          0.008553652377628396,
+          0.005136744247543845
+        ],
+        "mod_minus_base_median": 0.002937235023821927,
+        "wilcoxon_mod_vs_base_p": 0.02298736572265625,
+        "wilcoxon_rec_vs_mod_p": 0.025821685791015625
+      },
+      "Omega_Q4": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.004862605657713459,
+          0.002641244869622028,
+          0.008423871881042544,
+          0.005060217296932734
+        ],
+        "mod_minus_base_median": 0.002866224622316338,
+        "wilcoxon_mod_vs_base_p": 0.02298736572265625,
+        "wilcoxon_rec_vs_mod_p": 0.0289306640625
+      },
+      "Omega_Q5": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.004827677655420359,
+          0.002583422993836848,
+          0.008417249555961348,
+          0.005051471796697626
+        ],
+        "mod_minus_base_median": 0.0028780801718681914,
+        "wilcoxon_mod_vs_base_p": 0.02298736572265625,
+        "wilcoxon_rec_vs_mod_p": 0.03234100341796875
+      }
+    }
+  }
+}

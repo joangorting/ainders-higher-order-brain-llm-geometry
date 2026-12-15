@@ -1,0 +1,82 @@
+{
+  "title": "Pairwise Geometry and O-Information Cannot Identify Interaction Order: A Formally Verified Five-Party Framework and Eight-Confound Audit of Macroscopic Human Brains and Language Models",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "publication_date": "2026-12-15",
+  "description": "Two positive laws can share every pair marginal and zero O-information while differing in interaction order. We show what four-site matching identifies and audit eight confounds in four human cohorts (257 participants) and three language models. A stationary example has fifth-order temporal dependence despite zero instantaneous fifth-order divergence. We derive an exact conditional test for independent binary observations. With one fixed position per eligible article from 28,954 WikiText-103 inputs, held-out e-values reach 3.16e+8 for GPT-2 PCs and 7.32e+7 for Qwen2.5 norms. Stratifying by training-set token frequency reduces these common-tilt products to 0.053 and 2.36e-5. The two large SmolLM2 results also fall below one. Separate frequency-bin tilts retain evidence for Qwen norms (391.86). The observations support sensitivity to input mixing without identifying a causal mechanism. The 92 standalone Lean v4.34.1 files include 51 dependencies and 41 core modules. Verification covers 111 unique unconditional standard-axiom theorems, 41/41 leanchecker core modules and 19/19 empirical JSON receipts. The 29 Astra 65 theorems concern temporal dependence and independent-document e-values. The conditional test is derived on paper.",
+  "creators": [
+    {
+      "name": "Houlberg, Anders",
+      "affiliation": "Ainders"
+    },
+    {
+      "name": "Ainders Math Lab",
+      "affiliation": "Ainders"
+    }
+  ],
+  "license": "MIT",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/joangorting/ainders-higher-order-brain-llm-geometry",
+      "relation": "isVersionOf",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25205987",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://zenodo.org/records/25212836",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25212221",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25212492",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.5281/zenodo.25213404",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1162/089976603321043720",
+      "relation": "references",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1103/PhysRevLett.106.208102",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "keywords": [
+    "interaction order",
+    "O-information",
+    "variation of information",
+    "pentagram",
+    "maximum entropy",
+    "cyclic kernels",
+    "Walsh transform",
+    "entropy certificates",
+    "Copula-PT",
+    "phase surrogates",
+    "EEG",
+    "fMRI",
+    "language models",
+    "Lean 4",
+    "Ainders",
+    "temporal dependence",
+    "conditional e-values",
+    "common input",
+    "WikiText-103"
+  ],
+  "notes": "Published by Ainders Math Lab (https://www.ainders.dk), led by Anders Houlberg. MIT covers the software. The accompanying paper is licensed under CC BY 4.0. See AUTHORS.md for research credits and PAPER.md for data attribution."
+}

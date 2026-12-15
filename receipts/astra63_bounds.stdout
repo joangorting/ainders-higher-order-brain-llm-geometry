@@ -1,0 +1,8 @@
+Independence, hidden interaction, misspecified trial, infeasible repair and support controls pass.
+Normalized dyadic inputs. Integer bounds on all 152 fifth-order entropy increments.
+Maximum interval width, in 2^-112 nats: 90344792279123685133
+Maximum anchored contrast defect upper bound, same units: 45172572840438559341
+Maximum width < 2e-14 nats. Least I5 > 7.69e-7 nats.
+I5/TC > 0.01%: Cz 16/76, CAR 24/76. Remaining 112 strictly below.
+304 synthetic entropy drops > 0.003 nats and > 146 times original I5.
+Minimum entropy drop lower bound, in 2^-112 nats: 16034796786396461680814302620422

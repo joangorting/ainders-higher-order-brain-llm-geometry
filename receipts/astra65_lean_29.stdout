@@ -1,0 +1,61 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Bags.gibbs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bags.jensen' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bags.pointwise' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bags.budget' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bags.valid' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bags.threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bags.ceiling' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bags.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bags.orth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Bags.proper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.vanish' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.size' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.channel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.blind' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.nine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.reproduce' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.centered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.lag' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.power' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.even' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.odd' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.stationary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.chain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.marginal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ghost.two' depends on axioms: [propext, Classical.choice, Quot.sound]
+9 modules, 29 explicit axiom reports, no warnings.
+Rejected changed target Valid pooled p a q -> pooled p a r
+Rejected changed target Valid W (log ∘ q) -> W (log ∘ r)
+Rejected changed target Valid law r -> law q
+Rejected changed target Valid agrees W a F -> agrees (fun _ => False) a F
+Rejected changed target Valid ≤ 1 -> ≤ 2
+Rejected changed target Valid bundle p y * -> (bundle p y)^2 *
+Rejected changed target Threshold 1/t -> 1/(2*t)
+Rejected changed target Threshold t ≤ e z -> t ≥ e z
+Rejected changed target Ceiling entropy P -> entropy r
+Rejected changed target Ceiling  = n * P ->  = n * r
+Rejected changed target Proper lower g -> True
+Rejected changed target Proper dot v g -> dot v u
+Rejected changed target Channel 1/81 -> 1/80
+Rejected changed target Channel law (emit h) -> law u
+Rejected changed target One 2 * emit -> 3 * emit
+Rejected changed target One true -> false
+Rejected changed target Binary 1/32 -> 1/16
+Rejected changed target Binary bits b x -> bits b (-x)
+Rejected changed target Nine j ≠ t -> j = t
+Rejected changed target Nine p h * emit -> (p h)^2 * emit
+Rejected changed target Nine u x * g -> (u x)^2 * g
+Rejected changed target Nine p h * ∏ -> (p h)^2 * ∏
+Rejected changed target Lag K x y -> (K x y)^2
+Rejected changed target Lag  = a ->  = 2*a
+Rejected changed target Power 32 * n -> 33 * n
+Rejected changed target Power if i = j -> if i ≠ j
+Rejected changed target Chain a^n -> a^(n+1)
+Rejected changed target Chain π w h * -> π w k *
+Rejected changed target Two  = a^n ->  = a^(n+1)
+Rejected changed target Two emit k y -> emit h y

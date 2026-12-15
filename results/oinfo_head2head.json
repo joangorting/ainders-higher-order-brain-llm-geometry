@@ -1,0 +1,261 @@
+{
+  "max_theorem5_identity_err": 7.89486206444201e-15,
+  "refs": {
+    "Ref0_Cz": {
+      "Omega(P) [total 5-ch O-info, nats]": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.01446591120588181,
+          0.01026359324542625,
+          0.011818548691818975,
+          0.016016347787102703
+        ],
+        "mod_minus_base_median": -0.004579869718894791,
+        "mod_minus_base_mean": -0.0043244964545081175,
+        "wilcoxon_mod_vs_base_p": 0.104156494140625,
+        "wilcoxon_rec_vs_mod_p": 0.06628799438476562,
+        "spearman_hit_loss": 0.10105463761032929,
+        "spearman_dose": 0.38312888694003105
+      },
+      "Omega(Q4) [<=4-way O-info, nats]": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.01447625667770236,
+          0.01028071990876711,
+          0.011851784057835602,
+          0.01602796837354248
+        ],
+        "mod_minus_base_median": -0.00454179496615037,
+        "mod_minus_base_mean": -0.004319016324048519,
+        "wilcoxon_mod_vs_base_p": 0.104156494140625,
+        "wilcoxon_rec_vs_mod_p": 0.06628799438476562,
+        "spearman_hit_loss": 0.08260118204670396,
+        "spearman_dose": 0.37609899910626904
+      },
+      "3*D_KL(P||Q4) [pure 5th-order O-info drop, nats]": {
+        "medians_Base_Mild_Mod_Rec": [
+          1.22113409479457e-05,
+          1.61361591862719e-05,
+          1.298485168077149e-05,
+          1.1620586441534298e-05
+        ],
+        "mod_minus_base_median": 9.725775534430457e-07,
+        "mod_minus_base_mean": 5.480130458476107e-06,
+        "wilcoxon_mod_vs_base_p": 0.48996734619140625,
+        "wilcoxon_rec_vs_mod_p": 0.5152778625488281,
+        "spearman_hit_loss": -0.27680183345438025,
+        "spearman_dose": -0.0017574719584405095
+      },
+      "KL_5 - KL_5_PTsurr [5th-order excess over PT null]": {
+        "medians_Base_Mild_Mod_Rec": [
+          -1.45509468481689e-06,
+          -4.430361486696042e-07,
+          -1.490114954670077e-06,
+          -2.711827794909631e-06
+        ],
+        "mod_minus_base_median": 8.499014701079748e-07,
+        "mod_minus_base_mean": 1.5762535983628864e-06,
+        "wilcoxon_mod_vs_base_p": 0.5677604675292969,
+        "wilcoxon_rec_vs_mod_p": 0.5677604675292969,
+        "spearman_hit_loss": -0.10632705348565083,
+        "spearman_dose": 0.2583483778907549
+      },
+      "TC(P) [total correlation, nats]": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.1035725117374291,
+          0.09765594326886351,
+          0.09186661540999008,
+          0.10452155525460505
+        ],
+        "mod_minus_base_median": -0.021195353091902014,
+        "mod_minus_base_mean": -0.013764092988588494,
+        "wilcoxon_mod_vs_base_p": 0.104156494140625,
+        "wilcoxon_rec_vs_mod_p": 0.05457305908203125,
+        "spearman_hit_loss": 0.21880525882584342,
+        "spearman_dose": 0.4288231578594843
+      },
+      "DTC(P) [dual total correlation, nats]": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.08910660053154729,
+          0.08383290759268647,
+          0.08004348542363715,
+          0.08598115856482735
+        ],
+        "mod_minus_base_median": -0.01580875256184555,
+        "mod_minus_base_mean": -0.009439596534080377,
+        "wilcoxon_mod_vs_base_p": 0.104156494140625,
+        "wilcoxon_rec_vs_mod_p": 0.06628799438476562,
+        "spearman_hit_loss": 0.26889320964139796,
+        "spearman_dose": 0.4516702933192109
+      },
+      "Quartet_bound E_P[b] [CAT(0) quartet slack]": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.8615931620759973,
+          0.8560154483878655,
+          0.8608577511565483,
+          0.8646570208972353
+        ],
+        "mod_minus_base_median": -0.006046619701439604,
+        "mod_minus_base_mean": -0.008250103627143278,
+        "wilcoxon_mod_vs_base_p": 0.14468765258789062,
+        "wilcoxon_rec_vs_mod_p": 0.1956329345703125,
+        "spearman_hit_loss": 0.12565924502849643,
+        "spearman_dose": 0.2618633218076359
+      },
+      "TV(P, Q4) [5th-order total variation]": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.0008737869636213548,
+          0.0009857065935064643,
+          0.0008761132526482068,
+          0.0007497958754341757
+        ],
+        "mod_minus_base_median": -2.9752538837587474e-06,
+        "mod_minus_base_mean": 6.445525221483832e-05,
+        "wilcoxon_mod_vs_base_p": 0.7380905151367188,
+        "wilcoxon_rec_vs_mod_p": 0.4413337707519531,
+        "spearman_hit_loss": -0.21616905088818264,
+        "spearman_dose": -0.10544831750643056
+      },
+      "Z - Z_PTsurr [calibrated pentagram contrast]": {
+        "medians_Base_Mild_Mod_Rec": [
+          -0.009802069497498206,
+          -0.005879474180139635,
+          -0.017295004237287016,
+          -0.0004349802108536884
+        ],
+        "mod_minus_base_median": -0.0011147484429488465,
+        "mod_minus_base_mean": -0.010809537154134005,
+        "wilcoxon_mod_vs_base_p": 0.5948867797851562,
+        "wilcoxon_rec_vs_mod_p": 0.22532272338867188,
+        "spearman_hit_loss": 0.30843632870630944,
+        "spearman_dose": 0.20210927522065858
+      }
+    },
+    "Ref1_CAR": {
+      "Omega(P) [total 5-ch O-info, nats]": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.004827677655416807,
+          0.0025834229938350717,
+          0.008417249555957795,
+          0.005051471796697626
+        ],
+        "mod_minus_base_median": 0.002878080171866415,
+        "mod_minus_base_mean": 0.004779820026308606,
+        "wilcoxon_mod_vs_base_p": 0.02298736572265625,
+        "wilcoxon_rec_vs_mod_p": 0.03234100341796875,
+        "spearman_hit_loss": -0.0008787359792202547,
+        "spearman_dose": -0.39543119064911464
+      },
+      "Omega(Q4) [<=4-way O-info, nats]": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.004862605657709906,
+          0.00264124486962114,
+          0.008423871881040768,
+          0.005060217296931846
+        ],
+        "mod_minus_base_median": 0.002866224622316338,
+        "mod_minus_base_mean": 0.004771536444176237,
+        "wilcoxon_mod_vs_base_p": 0.02298736572265625,
+        "wilcoxon_rec_vs_mod_p": 0.0289306640625,
+        "spearman_hit_loss": -0.0008787359792202547,
+        "spearman_dose": -0.39543119064911464
+      },
+      "3*D_KL(P||Q4) [pure 5th-order O-info drop, nats]": {
+        "medians_Base_Mild_Mod_Rec": [
+          1.5942994122558515e-05,
+          1.8963627872188067e-05,
+          9.904786421707281e-06,
+          1.1058028706585789e-05
+        ],
+        "mod_minus_base_median": -6.9678593782747085e-06,
+        "mod_minus_base_mean": -8.283582133078687e-06,
+        "wilcoxon_mod_vs_base_p": 0.044559478759765625,
+        "wilcoxon_rec_vs_mod_p": 0.76800537109375,
+        "spearman_hit_loss": 0.0008787359792202547,
+        "spearman_dose": -0.14059775667524077
+      },
+      "KL_5 - KL_5_PTsurr [5th-order excess over PT null]": {
+        "medians_Base_Mild_Mod_Rec": [
+          -5.546665374522682e-07,
+          3.1873545161631385e-08,
+          -1.5297056231793572e-06,
+          -2.448417573950379e-06
+        ],
+        "mod_minus_base_median": -2.111588038878161e-06,
+        "mod_minus_base_mean": -2.1900388673298696e-06,
+        "wilcoxon_mod_vs_base_p": 0.06628799438476562,
+        "wilcoxon_rec_vs_mod_p": 0.6794281005859375,
+        "spearman_hit_loss": 0.15026385244666357,
+        "spearman_dose": -0.04393679896101274
+      },
+      "TC(P) [total correlation, nats]": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.0688802321703692,
+          0.06459287552229753,
+          0.08507591440607953,
+          0.07137796774624405
+        ],
+        "mod_minus_base_median": 0.016105165292092494,
+        "mod_minus_base_mean": 0.014816221539757018,
+        "wilcoxon_mod_vs_base_p": 0.049365997314453125,
+        "wilcoxon_rec_vs_mod_p": 0.012359619140625,
+        "spearman_hit_loss": 0.12917418894537744,
+        "spearman_dose": -0.29349781705956507
+      },
+      "DTC(P) [dual total correlation, nats]": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.06541902217128737,
+          0.05970311890315827,
+          0.07448629071017976,
+          0.06586327054705166
+        ],
+        "mod_minus_base_median": 0.014058506908902757,
+        "mod_minus_base_mean": 0.010036401513448411,
+        "wilcoxon_mod_vs_base_p": 0.05457305908203125,
+        "wilcoxon_rec_vs_mod_p": 0.0180816650390625,
+        "spearman_hit_loss": 0.13444660482069898,
+        "spearman_dose": -0.2583483778907549
+      },
+      "Quartet_bound E_P[b] [CAT(0) quartet slack]": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.8723058313764451,
+          0.8672930112677877,
+          0.8815896276724974,
+          0.8723190132284075
+        ],
+        "mod_minus_base_median": 0.012474267456700328,
+        "mod_minus_base_mean": 0.009325423723574823,
+        "wilcoxon_mod_vs_base_p": 0.060207366943359375,
+        "wilcoxon_rec_vs_mod_p": 0.025821685791015625,
+        "spearman_hit_loss": 0.03163449525192918,
+        "spearman_dose": -0.23374377047258776
+      },
+      "TV(P, Q4) [5th-order total variation]": {
+        "medians_Base_Mild_Mod_Rec": [
+          0.0009696720081242908,
+          0.001001536629844959,
+          0.0008222403690941772,
+          0.0008449694435249637
+        ],
+        "mod_minus_base_median": -0.0001474316390301136,
+        "mod_minus_base_mean": -0.0002213363170162457,
+        "wilcoxon_mod_vs_base_p": 0.007144927978515625,
+        "wilcoxon_rec_vs_mod_p": 0.6225624084472656,
+        "spearman_hit_loss": -0.08260118204670396,
+        "spearman_dose": -0.10369084554799006
+      },
+      "Z - Z_PTsurr [calibrated pentagram contrast]": {
+        "medians_Base_Mild_Mod_Rec": [
+          -0.006440917845369338,
+          0.019004510262828678,
+          -0.006392088361461906,
+          -0.00786683331232068
+        ],
+        "mod_minus_base_median": -0.008757923007725411,
+        "mod_minus_base_mean": -0.0039045788594075466,
+        "wilcoxon_mod_vs_base_p": 0.5677604675292969,
+        "wilcoxon_rec_vs_mod_p": 0.3524589538574219,
+        "spearman_hit_loss": 0.3796139430231501,
+        "spearman_dose": 0.41300591023351974
+      }
+    }
+  }
+}

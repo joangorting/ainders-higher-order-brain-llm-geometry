@@ -1,0 +1,19 @@
+=== C. elegans Static Structural Graph Control (White et al. 1986) ===
+
+[all] N=309, E=2511, MST_ctrl=4.03e-17
+  Binary controls vs MS-null: transitivity=0.2103 vs 0.1149±0.0026 (z=+36.22), rich_club(k>=28,n=32)=0.3609 vs 0.3560±0.0141 (z=+0.35)
+  PentagramSynergy Real = 0.01956 (NonCAT0=0.017%)
+    vs Null A (Maslov-Sneppen, 50 nulls): 0.02495±0.00050  z=-10.85  emp_p=0.0196
+    vs Null B (Fixed-Topology Weight-Shuffle, 50 nulls): 0.02443±0.00071  z=-6.84  emp_p=0.0196
+
+[chemical] N=281, E=2075, MST_ctrl=4.11e-17
+  Binary controls vs MS-null: transitivity=0.1877 vs 0.1173±0.0033 (z=+21.07), rich_club(k>=25,n=29)=0.3448 vs 0.3711±0.0219 (z=-1.20)
+  PentagramSynergy Real = 0.02212 (NonCAT0=0.027%)
+    vs Null A (Maslov-Sneppen, 50 nulls): 0.02492±0.00074  z=-3.78  emp_p=0.0196
+    vs Null B (Fixed-Topology Weight-Shuffle, 50 nulls): 0.02671±0.00056  z=-8.21  emp_p=0.0196
+
+[electrical] N=274, E=566, MST_ctrl=4.62e-17
+  Binary controls vs MS-null: transitivity=0.1463 vs 0.0388±0.0059 (z=+18.18), rich_club(k>=7,n=31)=0.1290 vs 0.1271±0.0106 (z=+0.18)
+  PentagramSynergy Real = 0.01919 (NonCAT0=0.030%)
+    vs Null A (Maslov-Sneppen, 50 nulls): 0.02198±0.00132  z=-2.12  emp_p=0.0588
+    vs Null B (Fixed-Topology Weight-Shuffle, 50 nulls): 0.02124±0.00097  z=-2.11  emp_p=0.0392

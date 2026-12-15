@@ -1,0 +1,13 @@
+=== C. elegans Head-to-Head: Pentagram 5-Point Tree-Defect vs Gromov 4-Point Delta (50 Null A + 50 Null B) ===
+
+[all] N=309, E=2511 | 5-tuple Pearson r(PentagramDefect, GromovDelta) = 0.5268
+  PentagramDefect: Real=0.01274 | vs MS-null=0.01844±0.00061 (z=-9.40) | vs WtShuf-null=0.01790±0.00045 (z=-11.52)
+  GromovDeltaNorm: Real=0.07514 | vs MS-null=0.10780±0.00303 (z=-10.79) | vs WtShuf-null=0.09768±0.00274 (z=-8.22)
+
+[chemical] N=281, E=2075 | 5-tuple Pearson r(PentagramDefect, GromovDelta) = 0.5159
+  PentagramDefect: Real=0.01417 | vs MS-null=0.01837±0.00060 (z=-6.97) | vs WtShuf-null=0.01961±0.00042 (z=-12.89)
+  GromovDeltaNorm: Real=0.09075 | vs MS-null=0.10755±0.00364 (z=-4.62) | vs WtShuf-null=0.11169±0.00220 (z=-9.53)
+
+[electrical] N=274, E=566 | 5-tuple Pearson r(PentagramDefect, GromovDelta) = 0.5410
+  PentagramDefect: Real=0.01229 | vs MS-null=0.01492±0.00134 (z=-1.96) | vs WtShuf-null=0.01420±0.00051 (z=-3.75)
+  GromovDeltaNorm: Real=0.06862 | vs MS-null=0.08979±0.00746 (z=-2.84) | vs WtShuf-null=0.07640±0.00251 (z=-3.10)

@@ -1,0 +1,11 @@
+Cambridge g: rank 32/32, Euclidean condition number in (82,83).
+Sign-invariant fraction of squared fifth-order kernel norm in (0.022%,0.023%).
+Fraction rounded: 0.022080274%
+Kernel R_g from exact projection: 0.502398381021
+152/152 repaired tables, 4864/4864 exact sign checks against certified fit uncertainty.
+152/152 attain both signs. All five axes reversed: 133/152 change sign.
+Literal normalized dyadics, exact feasible repairs and true Q4 agree on every sign.
+152/152 Walsh diagonalizations, inverse reconstructions, means and energies exact.
+Maximum I5 width in units of 2^-112 nats: 1578868967
+Maximum squared stability radius 7.602e-26; minimum score magnitude 4.0613e-08; minimum two-sided peak 1.8317e-05.
+Maximum width 3.0408e-25 nats.

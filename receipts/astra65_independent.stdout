@@ -1,0 +1,2 @@
+IPF checked all 12986 fits and 32 rank comparisons. All marginal errors below 2e-15.
+KL and entropy increments agree within 1e-13. All displayed means, SDs and z values agree to rounding.

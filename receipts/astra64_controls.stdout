@@ -1,0 +1,4 @@
+Binary: 64 controlled Q4 laws, 64 perturbed root brackets, 122880 orbit entries,
+singleton fiber, uniform, pure parity, ambiguous rank and tie checks passed.
+Ternary: six exact rational lifts, all 2916 atoms, means, thresholds and covariance checks passed.
+32 controlled ternary directions, sharp spread equality, rank-one kernel and two invalid fits checked.

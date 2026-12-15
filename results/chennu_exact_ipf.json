@@ -1,0 +1,7 @@
+{
+  "n_distributions": 152,
+  "max_ipf_marginal_err": 9.898332153923661e-15,
+  "max_ipf_steps": 15,
+  "max_theorem5_residual_nats": 7.731852267808814e-15,
+  "max_abs_diff_vs_saved_Q4": 3.198049464137043e-14
+}

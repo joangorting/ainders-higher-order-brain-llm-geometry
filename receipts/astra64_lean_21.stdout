@@ -1,0 +1,47 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Axes.lift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.orthogonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.symmetric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.inversion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.expansion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.dot_sum' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.diagonal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.recovery' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.gram' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.max_cell' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.spread' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.finite_kl' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.strong' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.regret' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.stability' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.binary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Axes.binaryOrbit' depends on axioms: [propext, Classical.choice, Quot.sound]
+10 modules, 21 explicit axiom reports, no warnings.
+Rejected changed target Lift (∀ x, (∑ b, w x b) = p x) -> (∀ x, (∑ b, w x b) ≤ p x)
+Rejected changed target Lift then d i else 0 -> then d i else 1
+Rejected changed target Lift  = x i ->  ≠ x i
+Rejected changed target Lift 0 ≤ w x b -> 0 < w x b
+Rejected changed target Diagonal r ∘ extreme -> g ∘ extreme
+Rejected changed target Diagonal Γ r g -> Γ g r
+Rejected changed target Recovery 2^k -> 3^k
+Rejected changed target Recovery  ≠ 0 ->  = 0
+Rejected changed target Average (-1:ℝ) -> (1:ℝ)
+Rejected changed target Average _ => 1 -> _ => 2
+Rejected changed target Energy (2^k : ℝ)^2 -> (2^k : ℝ)^3
+Rejected changed target Energy dot r r -> dot g g
+Rejected changed target Spread 2^k -> 3^k
+Rejected changed target Spread  ≤  ->  ≥ 
+Rejected changed target Strong 2 * kl -> 1 * kl
+Rejected changed target Strong interaction (p-q) -> interaction p
+Rejected changed target Regret 2 * 2^k -> 3 * 2^k
+Rejected changed target Regret H y - H F -> H F - H y
+Rejected changed target Stability 4 * dot L L -> 2 * dot L L
+Rejected changed target Stability H F ≤ H y -> H F ≥ H y
+Rejected changed target Binary ↔ -> →
+Rejected changed target Binary false -> true
+Rejected changed target BinaryOrbit parity m * -> 1 *
+Rejected changed target BinaryOrbit xor -> and

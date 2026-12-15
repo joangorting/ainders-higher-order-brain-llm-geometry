@@ -1,0 +1,39 @@
+{
+  "eegmmidb": {
+    "broadband_1_40Hz": {
+      "n_tables": 200,
+      "n_feasible_lower": 137,
+      "max_bracket_width_nats": 0.0031711433540880956,
+      "median_bracket_width_nats": 2.184384994246861e-14,
+      "median_I5_upper_nats": 0.002083315577586561,
+      "max_I5_upper_nats": 0.0033787935669982246
+    },
+    "alpha_8_12Hz_env": {
+      "n_tables": 200,
+      "n_feasible_lower": 86,
+      "max_bracket_width_nats": 0.01927021918190779,
+      "median_bracket_width_nats": 0.0023468098140215733,
+      "median_I5_upper_nats": 0.009138843132633087,
+      "max_I5_upper_nats": 0.01927021918190779
+    }
+  },
+  "ds004504": {
+    "broadband_4_40Hz": {
+      "n_tables": 88,
+      "n_feasible_lower": 69,
+      "max_bracket_width_nats": 0.0008778884990234797,
+      "median_bracket_width_nats": 1.6975910469531133e-14,
+      "median_I5_upper_nats": 0.0006583610106572246,
+      "max_I5_upper_nats": 0.0010389883000606723
+    },
+    "alpha_8_12Hz_env": {
+      "n_tables": 88,
+      "n_feasible_lower": 47,
+      "max_bracket_width_nats": 0.006086525856743798,
+      "median_bracket_width_nats": 2.5919677944894206e-14,
+      "median_I5_upper_nats": 0.00489331177800142,
+      "max_I5_upper_nats": 0.007996971189232956
+    }
+  },
+  "elapsed_s": 10.86
+}

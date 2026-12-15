@@ -1,0 +1,35 @@
+Lean (version 4.34.1, arm64-apple-darwin24.6.0, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+'Ternary.basis_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.basis_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.synth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.coordinates' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.cube_perm' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.expand_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.six' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.alternating' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.hit_line' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.transitive' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.score_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.invisible' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.divergence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.divergence_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.kl_entropy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Ternary.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+9 modules, 17 explicit axiom reports, no warnings.
+Rejected changed target Coordinates ↔ -> ∧
+Rejected changed target Coordinates r (emb b) -> 1
+Rejected changed target Complement star.trans σ -> σ.trans star
+Rejected changed target Complement score r g + -> score r g -
+Rejected changed target Six ∃ s : Bool -> ∀ s : Bool
+Rejected changed target Six star) - -> star) +
+Rejected changed target Alternating col g 3 -> col g 2
+Rejected changed target Alternating col g 1 -> col g 4
+Rejected changed target Invisible 0 < model -> 0 ≤ model
+Rejected changed target Invisible model t ≠ flat -> model t = flat
+Rejected changed target Invisible 1/81 -> 1/243
+Rejected changed target Invisible score flat -> score (model t)
+Rejected changed target Divergence 2/9 -> 1/9
+Rejected changed target Divergence 0 < kl -> 0 = kl
+Rejected changed target Certificate ≤ kl -> ≥ kl
+Rejected changed target Certificate 2 * ε -> 1 * ε

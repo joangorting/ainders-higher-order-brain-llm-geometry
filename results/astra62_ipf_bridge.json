@@ -1,0 +1,33 @@
+{
+  "max_pair_diff": 1.1102230246251565e-16,
+  "laws": {
+    "Pairwise_Ind_I": {
+      "Omega_P": -5.551115123125783e-17,
+      "Omega_Q2": -5.551115123125783e-17,
+      "Omega_Q4": -5.551115123125783e-17,
+      "KL2": 0.0,
+      "KL3": 0.0,
+      "KL4_irreducible_5way": 0.0,
+      "thm5_residual": 0.0,
+      "Gamma_diff": 0.0,
+      "log_interaction_contrast": 2.842170943040401e-14,
+      "ipf_err_Q4": 0.0,
+      "ipf_steps_Q4": 1,
+      "min_cell_prob": 9.094947017729282e-13
+    },
+    "Matched_Irreducible_5Way_B": {
+      "Omega_P": 2.0816681711721685e-16,
+      "Omega_Q2": 1.1102230246251565e-16,
+      "Omega_Q4": 5.110342778114063e-08,
+      "KL2": 3.8459198813191535e-05,
+      "KL3": 9.14762746385756e-07,
+      "KL4_irreducible_5way": 1.7034474514285994e-08,
+      "thm5_residual": 4.030115834198238e-15,
+      "Gamma_diff": 1.1810841205051048e-07,
+      "log_interaction_contrast": -15.81157944240124,
+      "ipf_err_Q4": 8.407676900506661e-15,
+      "ipf_steps_Q4": 38,
+      "min_cell_prob": 1.9237216080966846e-10
+    }
+  }
+}

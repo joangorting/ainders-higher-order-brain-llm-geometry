@@ -1,0 +1,4 @@
+max |g-cyclic mean| = 14 / 5629499534213120 < 5e-15
+exact ranks (cyclic mean, centered orbit, literal saved floats) 6 5 27
+32 independent local +0/+1 symbol-shift probes, rank 32 over Q and mod 1000000007
+54 plus, 54 minus, 135 unchanged. All cuts and all 120 x 243 orbit sums zero. Four negative controls pass.

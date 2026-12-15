@@ -1,0 +1,8 @@
+32 emission laws, all proper marginal and median sign checks passed
+retained lag 1 power 105.822832661 iid 32
+810 independent deterministic alternative bags, log E 7.8669737915
+null uniform latent offset, 1 source rejects 0/3, 810 false copies reject 1/3
+four invalid inputs rejected
+reported real-text ternary I5 0.003317052782, 2T I5 105.296523499
+if held-out pooled I5 equals that value, threshold 20 requires at least 904 bags
+if held-out pooled I5 equals that value, threshold 500 requires at least 1874 bags

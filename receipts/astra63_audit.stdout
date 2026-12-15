@@ -1,0 +1,58 @@
+152 archived laws (19 x 4 x 2), 999 surrogate scores per law
+Newton Q2: 50 parameters, 6 updates, max moment error < 2e-15
+Newton Q3: 130 parameters, 6 updates, max moment error < 2e-15
+Newton Q4: 210 parameters, 7 updates, max moment error < 2e-15
+Q4 archive error < 1e-13. KL ladder, TC sum and Omega identity errors < 2e-14.
+All 16 order_ladder rows and 2 empirical Omega rows match levels, contrasts and signed-rank tests.
+Six observed scores per law recomputed to < 2e-10 (archived calibration; quartet_bound excluded).
+Z wider 4th/16th endpoints -0.05577232138 0.04794172781 -0.04009630293 0.03596267618
+Z PT centered Mod-Base median Cz/CAR -0.001114748443 -0.008757923008 phase p 0.938 0.561
+order only PT centered Mod-Base median Cz/CAR -0.0008182791275 -0.0002563335616 phase p 0.13 0.683
+KL PT centered Mod-Base median Cz/CAR 8.499014701e-07 -2.111588039e-06 phase p 0.473 0.102
+TV PT centered Mod-Base median Cz/CAR 2.268623148e-05 -0.0001356347384 phase p 0.818 0.174
+P[5th,15th] coverage under continuous iid median model 0.9807891845703125
+P[4th,16th] coverage under continuous iid median model 0.995574951171875
+Ref0_Cz I5/TC % quants 0.0004474054679 0.003230849019 0.004721971218 0.008682060838 0.04640567096 at/above 0.01% 16 /76
+Ref0_Cz 2 minus 0 paired Omega, Q2, residual median/mean/signed-rank p
+-0.004579869719 -0.004324496455 0.1041564941
+-0.004963542982 -0.004591924558 0.1041564941
+8.446692903e-05 0.0002674281033 0.1231880188
+ratios medians/means 1.083773838 1.061840287 positive residuals 13
+Ref0_Cz 3 minus 2 paired Omega, Q2, residual median/mean/signed-rank p
+0.004107737101 0.00463902868 0.06628799438
+0.004553607558 0.004849586413 0.04455947876
+-0.0001656526041 -0.0002105577331 0.2934989929
+ratios medians/means 1.108544059 1.045388323 positive residuals 6
+Ref1_CAR I5/TC % quants 0.001249466882 0.004020741731 0.006983791053 0.0122440086 0.1017439935 at/above 0.01% 24 /76
+Ref1_CAR 2 minus 0 paired Omega, Q2, residual median/mean/signed-rank p
+0.002878080172 0.004779820026 0.02298736572
+0.002897611069 0.004578780019 0.02582168579
+0.0001130778579 0.0002010400074 0.009452819824
+ratios medians/means 1.006786085 0.9579398374 positive residuals 12
+paired residual sign CI -6.736278905e-05 0.0003272784981 abs residual/abs total 0.03525594399
+Ref1_CAR 3 minus 2 paired Omega, Q2, residual median/mean/signed-rank p
+-0.002487096243 -0.004881632624 0.03234100342
+-0.002585827086 -0.004775972568 0.03234100342
+-3.75931983e-05 -0.0001056600558 0.2579269409
+ratios medians/means 1.039697235 0.9783555904 positive residuals 7
+CAR Mod-Base additive decomposition of mean (exploratory)
+full, Q2, residual, Q3-Q2, Q4-Q3, Q5-Q4
+means 0.004779820026 0.004578780019 0.0002010400074 0.0001753417064 1.741471886e-05 8.283582132e-06
+signed ranks 0.02298736572 0.02582168579 0.009452819824 0.07283401489 0.3124084473 0.04455947876
+all leave-one-out residual means 0.0001575578271 0.0001944721811 0.0002059267935 0.0002152582229 0.0002201419541
+CAR-Cz interaction, paired median/mean/p 0.007327962602 0.009104316481 0.008232116699
+four post-hoc Omega tests smallest p, Holm minimum 0.02298736572 0.09194946289
+CAR/Cz, Mod-Base/Rec-Mod, observed/Q2/residual. Sign flip on mean, then 12-column max
+0.02159118652 0.0263710022 0.007564544678 0.02308654785 0.02668762207 0.08554840088 0.1148262024 0.08546447754 0.1439857483 0.07917022705 0.05730819702 0.2896881104
+0.1248283386 0.1503410339 0.07884216309 0.137840271 0.1582641602 0.4410057068 0.5489501953 0.4385566711 0.6578102112 0.4246673584 0.3298873901 0.8978004456
+alpha_8_12Hz_env reported max_theorem5_err 0.003586114679
+broadband_1_40Hz_raw reported max_theorem5_err 3.712503509e-05
+Fraction of squared Euclidean fifth-order residual, five-number summaries
+rank 6 nonzero singular values 11.01557683 0.9631873034 0.9631873034 0.9631873034 0.9631873034 0.9631873034
+rank 5 nonzero singular values 0.9631873034 0.9631873034 0.9631873034 0.9631873034 0.9631873034
+single ordering 3.381966454e-06 0.04278451028 0.1823536242 0.3420726112 0.7397322971
+all orderings 0.009125632617 0.128205262 0.2355057386 0.3967393047 0.8066689663
+order only 0.001583640927 0.01810465588 0.03556158196 0.06528289463 0.2115244756
+invisible to orbit 0.1933310337 0.6032606953 0.7644942614 0.871794738 0.9908743674
+fraction of template squared norm in pooled component 0.9631799439
+six complementary pairs checked: 6
