@@ -201,3 +201,7 @@ No raw participant signals, hidden activations, pretrained weights or full surro
 Published companions include [Paper 1](https://doi.org/10.5281/zenodo.25205987) ([updated release](https://zenodo.org/records/25212836)), [Paper 2](https://doi.org/10.5281/zenodo.25212221), [Paper 3](https://doi.org/10.5281/zenodo.25212492) and [Paper 4 on the five-party pentagram law](https://doi.org/10.5281/zenodo.25213404).
 
 Use [CITATION.cff](CITATION.cff) for the software and its preferred paper citation. [Zenodo metadata](.zenodo.json) describes the software deposit. The software is licensed under MIT and the paper under CC BY 4.0. Cite the original data and model providers when reusing their work. Their own terms apply.
+
+## AI-Assisted Research & Verification Disclosure
+
+This work was conducted by **Anders Houlberg** (Research Lead, Ainders Math Lab, Copenhagen, Denmark) using Ainders Math Lab's AI-assisted mathematical research and formal-verification workflow, covering literature analysis, search-heuristic engineering, formalization, code synthesis, and independent multi-model adversarial review. Every mathematical claim and certificate in this repository is independently machine-checked by formal proof kernels and/or deterministic external verifiers, and the human author takes full responsibility for the release.
